@@ -1,6 +1,6 @@
 # 단산학당 영상관
 
-https://pcwook-dev.github.io/dansan-column/
+https://pcwook-dev.github.io/dansan/
 
 쉽게 풀어 만든 영상과 책 홍보 영상만 모읍니다. 원본 강의, 책 목록, 강좌 신청은 공식 홈페이지 https://dansan.co.kr 에 있습니다.
 `main`에 올리면 자동으로 공개됩니다.
