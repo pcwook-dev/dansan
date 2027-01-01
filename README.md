@@ -15,7 +15,7 @@ https://pcwook-dev.github.io/dansan/
 
 - `id`: 영문 소문자, 숫자, 하이픈. 공유 링크(`#v-id`)에 쓰이므로 나중에 바꾸지 않습니다.
 - `type`: `classic`(고전) 또는 `book`(책 홍보)
-- `book`: 고전은 `lectures/index.json`의 `name` 가운데 하나(논어, 맹자, 시경, 천자문, 한시 등 20가지). 책 홍보는 `books.json`의 `title`과 똑같은 책 제목.
+- `book`: 고전은 `lectures/index.json`의 `name` 가운데 하나(논어, 맹자, 시경, 한시 등). 책 홍보는 `books.json`의 `title`과 똑같은 책 제목.
 - `title`, `summary`, `hanja`(`[[한자, 독음, 뜻]]`)
 - `file`: `videos/이름.mp4`(25MB 이하)와 `posters/이름.jpg`(9:16)의 이름. 가로 영상이면 `"wide": true`를 더합니다.
 - `youtube`: 바탕이 된 원본 강의 ID(`lectures/`에서 찾습니다). 넣으면 원본 강의 목록에 "쉬운 영상" 표시가 붙습니다. `file`이 있으면 "원본 강의 듣기" 단추가 되고, 없으면 이 영상을 재생합니다.
@@ -35,4 +35,5 @@ https://pcwook-dev.github.io/dansan/
 단산학당 유튜브(@DansanAcademy) 재생목록을 책과 편으로 나눠 정리한 것입니다. 앞으로 쉬운 영상을 만들 차례표로도 씁니다.
 
 - `index.json`: 책 이름, 한자, 파일 이름(`slug`), 강의 수. 화면에 나오는 순서이기도 합니다.
+- `cheonjamun.json`(천자문)은 화면에서 뺐습니다. 다시 넣으려면 `index.json`에 추가합니다.
 - `책.json`: `parts`는 `[편 이름, [[유튜브 ID, 강의 제목], ...]]`의 목록입니다. 강의를 더하면 `index.json`의 `count`도 고칩니다.

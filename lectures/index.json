@@ -6,7 +6,6 @@
   {"name": "시경", "hanja": "詩經", "slug": "sigyeong", "count": 636},
   {"name": "서경", "hanja": "書經", "slug": "seogyeong", "count": 27},
   {"name": "주역", "hanja": "周易", "slug": "juyeok", "count": 378},
-  {"name": "천자문", "hanja": "千字文", "slug": "cheonjamun", "count": 115},
   {"name": "한시", "hanja": "漢詩", "slug": "hansi", "count": 313},
   {"name": "명심보감", "hanja": "明心寶鑑", "slug": "myeongsim", "count": 88},
   {"name": "추구집", "hanja": "推句集", "slug": "chugu", "count": 45},
