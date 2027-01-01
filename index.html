@@ -1,65 +1,147 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
-<title>단산 박찬근 칼럼 영상</title>
-<meta name="claude:search" content="부산포커스에 연재되는 단산 박찬근 칼럼을 글마다 1분 남짓한 수묵 영상으로 모은 페이지. 영상을 골라 재생하고, 내용 요약과 핵심 한자를 읽고, 영상 파일을 내려받고, 원문으로 갈 수 있다. 한지와 먹빛의 영상 서재, 칼럼 아카이브.">
+<title>단산학당 영상관</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="부산포커스 단산 박찬근 칼럼을 수묵 영상으로 봅니다. 재생, 다운로드, 핵심 한자 풀이.">
-<meta property="og:title" content="단산 박찬근 칼럼 영상"><meta property="og:description" content="한자와 고전을 1분 남짓한 수묵 영상으로"><meta property="og:type" content="website">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Serif+KR:wght@700&display=swap">
+<meta name="description" content="단산 박찬근의 칼럼과 고전을 짧은 영상으로 봅니다.">
+<meta property="og:title" content="단산학당 영상관"><meta property="og:description" content="단산 박찬근의 칼럼과 고전을 짧은 영상으로 봅니다">
+<meta property="og:type" content="website"><meta property="og:url" content="https://pcwook-dev.github.io/dansan-column/"><meta property="og:image" content="https://pcwook-dev.github.io/dansan-column/og.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600&family=Noto+Serif+KR:wght@500;700&display=swap">
 <style>
-:root{color-scheme:dark;--night:#16243a;--deep:#0f1a2b;--paper:#f4eee1;--ink:#1f2a36;--moon:#f5ce86;--mist:#b7c3c8;--line:#d8ceb9}
+:root{--indigo:#17264d;--deep:#0e1936;--gold:#dfbd74;--pale:#e6e8ee;--mute:#aab4ca;--hanji:#eceeeb;--ink:#1e2533;--soft:#515b6c;--jade:#235a52;--serif:"Noto Serif KR","Noto Serif CJK KR","AppleMyungjo","Batang",serif}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--deep);color:var(--paper);font:17px/1.7 "Nanum Myeongjo","Noto Serif KR","AppleMyungjo","Batang",serif;word-break:keep-all;overflow-x:clip}
-.in{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
-.top{background:linear-gradient(var(--deep),var(--night) 70%,#24405a);position:relative;overflow:hidden}
-.top svg{position:absolute;left:0;bottom:0;width:100%;height:clamp(120px,20vw,280px);opacity:.55}
-header{position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;padding-top:26px}
-h1{font-size:clamp(22px,3vw,28px);margin:0;font-weight:800}header p{margin:0;color:var(--mist);font-size:15px}
-.now{position:relative;display:grid;grid-template-columns:minmax(0,370px) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:28px 52px}
-video{display:block;width:100%;aspect-ratio:9/16;background:#0a121e;border-radius:10px;box-shadow:0 24px 60px #0008}
-time{color:var(--moon);font-size:16px;font-weight:700}
-h2{font-size:clamp(28px,4.2vw,46px);line-height:1.28;margin:.25em 0 .5em;font-weight:800;text-wrap:balance}
-.now p{max-width:36em;margin:0 0 1.2em}
-dl{margin:0 0 1.6em;display:grid;gap:2px}dt{margin-top:12px;font:700 clamp(23px,2.7vw,32px)/1.35 "Noto Serif KR","Nanum Myeongjo",serif;color:var(--moon)}dd{margin:0;font-size:16px;color:#dfe5e6}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{margin:0;background:var(--indigo);color:var(--pale);font:17px/1.7 "IBM Plex Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+.in{max-width:1200px;margin:auto;padding-inline:max(4vw,18px)}
+h1,h2,h3,.hj{font-family:var(--serif);font-weight:700;margin:0;text-wrap:balance}
+h2{font-size:clamp(27px,3.4vw,38px);line-height:1.35}
+p{margin:0}a{color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.light :focus-visible{outline-color:var(--jade)}
+.nav{position:sticky;top:0;z-index:5;background:var(--deep)}
+.nav .in{display:flex;align-items:center;gap:22px;height:58px;overflow-x:auto;scrollbar-width:none}
+.nav a{flex:none;text-decoration:none;white-space:nowrap;padding:12px 0;font-size:16px}
+.nav a:hover{color:var(--gold)}
+.nav .home{font:700 20px var(--serif);color:var(--gold)}
+.nav .out{margin-left:auto;color:var(--mute)}
+.hero .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(34px,5vw,64px)}
+h1{font-size:clamp(42px,5.4vw,70px);line-height:1.2;color:var(--gold)}
+.hero .lead{font-size:clamp(18px,1.7vw,21px);margin-top:16px;max-width:23em}
+.hero .how{color:var(--mute);margin-top:14px;font-size:16px}
+.leaf{border:3px solid var(--gold);padding:5px}
+.leaf ol{list-style:none;margin:0;padding:0;border:1px solid var(--gold);display:flex;flex-direction:row-reverse;height:clamp(290px,30vw,370px)}
+.leaf li{flex:1;display:flex}
+.leaf li+li{border-right:1px solid #dfbd7466}
+.leaf button{all:unset;cursor:pointer;flex:1;display:flex;justify-content:center;padding-top:20px;writing-mode:vertical-rl;font:500 clamp(25px,3vw,40px)/1 var(--serif);letter-spacing:.16em;color:var(--gold);align-items:center;justify-content:flex-start}
+.leaf button:hover,.leaf button[aria-current=true]{background:var(--gold);color:var(--deep)}
+.leaf button:focus-visible{outline:3px solid #fff;outline-offset:-4px}
+.watch{background:var(--deep)}
+.now{display:grid;grid-template-columns:minmax(0,350px) minmax(0,1fr);gap:clamp(24px,5vw,68px);align-items:center;padding-block:48px 56px}
+.now.wide{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,48px)}
+.scr{aspect-ratio:9/16;background:#060c1c}.wide .scr{aspect-ratio:16/9}
+.scr video,.scr iframe{display:block;width:100%;height:100%;border:0}
+.yt{all:unset;cursor:pointer;position:relative;display:block;width:100%;height:100%}
+.yt img{width:100%;height:100%;object-fit:cover;display:block}
+.yt span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--gold);color:var(--deep);font-weight:600;padding:12px 24px;white-space:nowrap}
+.yt:focus-visible{outline:3px solid #fff}
+.kind{color:var(--gold);font-size:16px}
+.now h2{margin:.2em 0 .55em}.now .sum{max-width:36em}
+dl{margin:20px 0 26px}dt{font:700 clamp(21px,2.3vw,28px)/1.45 var(--serif);color:var(--gold);margin-top:12px}dd{margin:0;font-size:16px}
 .go{display:flex;flex-wrap:wrap;gap:10px}
-.go a,.go button{font:700 16px/1 "Nanum Myeongjo",serif;min-height:48px;padding:0 22px;display:inline-flex;align-items:center;border-radius:6px;border:1px solid #ffffff55;background:none;color:var(--paper);text-decoration:none;cursor:pointer}
-[hidden]{display:none!important}.go .main{background:var(--moon);border-color:var(--moon);color:var(--deep)}
-:focus-visible{outline:3px solid var(--moon);outline-offset:3px}
-.say{min-height:1.7em;font-size:15px;color:var(--mist);margin:.6em 0 0!important}
-.all{background:var(--paper);color:var(--ink);padding-block:44px 64px;color-scheme:light}
-.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:24px}
-h3{font-size:28px;margin:0;font-weight:800}
-input{font:16px "Nanum Myeongjo",serif;height:46px;width:min(100%,300px);padding:0 14px;border:1px solid #8d897c;border-radius:6px;background:#fffdf7;color:var(--ink)}
-ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,196px),1fr));gap:30px 20px}
-li button{all:unset;cursor:pointer;display:block;width:100%}li button:focus-visible{outline:3px solid #1f5d56;outline-offset:4px}
-li img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px;background:var(--line)}
-li [aria-current=true] img{outline:4px solid #cf6078;outline-offset:3px}
-li time{display:block;color:#6a4a33;margin-top:12px;font-size:15px}li b{display:block;line-height:1.45;font-size:17px}
-footer{background:var(--deep);color:var(--mist);font-size:15px;padding-block:28px 40px}footer a{color:var(--paper)}
-@media(max-width:760px){.now{grid-template-columns:1fr;gap:22px;padding-block:18px 40px}.now video{max-width:min(100%,62vh);margin:auto}ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}li b{font-size:16px}input{width:100%}}
+.btn{font-family:inherit;font-size:16px;font-weight:600;line-height:1.3;min-height:48px;padding:10px 20px;display:inline-flex;align-items:center;border:1px solid currentColor;background:none;color:inherit;text-decoration:none;cursor:pointer}
+.btn.main{background:var(--gold);border-color:var(--gold);color:var(--deep)}
+.btn:hover{text-decoration:underline;text-underline-offset:4px}
+.say{min-height:1.7em;margin-top:10px;font-size:16px;color:var(--mute)}
+.light{background:var(--hanji);color:var(--ink)}
+.sec{padding-block:clamp(48px,6vw,80px)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 32px;margin-bottom:28px}
+.top p{color:var(--soft);margin-top:6px;max-width:38em}
+input{font:16px "IBM Plex Sans KR","Noto Sans CJK KR",sans-serif;height:48px;width:min(100%,300px);padding:0 14px;border:1px solid #6f7886;border-radius:0;background:#fff;color:var(--ink)}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px 18px}
+.card{all:unset;cursor:pointer;display:block;width:100%}.light .card:focus-visible{outline:3px solid var(--jade);outline-offset:4px}
+.card img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#cdd2d3}
+.card[aria-current=true] img{outline:4px solid var(--jade);outline-offset:3px}
+.card time{display:block;color:var(--soft);margin-top:12px;font-size:15px}.card b{display:block;font:700 17px/1.5 var(--serif)}
+.card:hover b{text-decoration:underline;text-underline-offset:4px}
+.more{margin-top:32px}
+.vids{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px}.vids img{aspect-ratio:16/9}.vids b{margin-top:12px}
+.line{border-top:1px solid #b9c0c2}
+.light.books{background:#d5dcd9}
+.shelf{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,210px));gap:36px 30px}
+.shelf a{text-decoration:none;display:block}.shelf a:hover b{text-decoration:underline;text-underline-offset:4px}
+.cover{display:block;position:relative;aspect-ratio:5/7;background:#a9823c;box-shadow:3px 3px 0 #f6f3ea,4px 4px 0 #8b8f8c}
+.cover[data-g=삼경]{background:var(--indigo)}.cover[data-g="그 밖"]{background:var(--jade)}
+.cover::before{content:"";position:absolute;inset:0 0 0 auto;width:12%;border-left:1.5px solid #f3ead2;background:repeating-linear-gradient(#f3ead2 0 1.5px,transparent 1.5px 20%);background-position:0 10%}
+.cover i{position:absolute;left:10%;top:8%;min-height:62%;width:27%;display:flex;align-items:center;justify-content:flex-start;padding-top:10px;background:#f6f3ea;color:var(--ink);border:1px solid #1e253355;outline:1px solid #1e253322;outline-offset:-5px;writing-mode:vertical-rl;font:700 clamp(19px,2.1vw,28px)/1 var(--serif);letter-spacing:.1em;font-style:normal}
+.shelf b{display:block;font:700 18px/1.45 var(--serif);margin-top:16px}.shelf small{display:block;font-size:15px;line-height:1.55;color:#414b58}
+.promo{margin-bottom:44px}
+.link .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px 40px}.link p{margin-top:8px;max-width:32em}
+.parts{list-style:none;margin:0 0 32px;padding:0;display:grid;grid-template-columns:repeat(10,1fr);border-top:1px solid #8c969c;border-left:1px solid #8c969c}
+.parts li{border:1px solid #8c969c;border-width:0 1px 1px 0;display:flex}
+.parts button,.parts span{all:unset;flex:1;text-align:center;padding:10px 2px;font-size:14px;line-height:1.5;color:#5d6674}
+.parts button{cursor:pointer;color:#fff;background:var(--jade)}.parts button[aria-pressed=true]{background:var(--indigo)}.parts button:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+.parts b{display:block;font:700 19px/1.5 var(--serif)}
+footer{background:var(--deep);color:var(--mute);font-size:15px;padding-block:28px 44px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.vids{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.hero .in,.now,.now.wide{grid-template-columns:minmax(0,1fr)}.hero .in{gap:26px}.leaf ol{height:250px}.leaf button{font-size:27px;padding-top:14px}.now{padding-block:24px 44px}.now:not(.wide) .scr{width:min(100%,46vh);margin:auto}.grid,.shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}.vids{grid-template-columns:minmax(0,1fr)}.cover i{font-size:25px}input{width:100%}.parts{grid-template-columns:repeat(5,1fr)}.nav .in{gap:20px}.nav .out{margin-left:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
-<div class="top"><svg viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#3c5a70" d="M0 300V190q90-70 170-20 80-120 190-30 90-70 180 20 130-150 270-20 90-60 170 10 100-50 220 20V300z"/><path fill="#1d3247" d="M0 300V240q140-70 260-10 120-80 270 0 150-60 290 0 160-70 380-10V300z"/></svg>
-<div class="in"><header><h1>단산 박찬근 칼럼 영상</h1><p>부산포커스 연재 칼럼을 수묵 영상으로 봅니다</p></header>
-<main class="now"><video id="v" controls playsinline preload="metadata"></video>
-<section aria-live="polite"><time id="d"></time><h2 id="t">불러오는 중입니다</h2><p id="s"></p><dl id="h"></dl>
-<div class="go"><a class="main" id="dl" href="#" download>영상 다운로드</a><a id="src" target="_blank" rel="noopener">원문 읽기</a><button id="cp" type="button">링크 복사</button></div><p class="say" id="say" role="status"></p></section></main></div></div>
-<div class="all"><div class="in"><div class="bar"><h3 id="n">전체 칼럼</h3><input id="q" type="search" aria-label="칼럼 찾기" placeholder="제목, 한자, 내용으로 찾기"></div><ul id="g"></ul><p id="none" hidden>찾는 칼럼이 없습니다.</p></div></div>
-<footer><div class="in">글: 단산 박찬근, <a href="https://m.pusanfocus.com/b.html?n_n=%EB%8B%A8%EC%82%B0%EB%B0%95%EC%B0%AC%EA%B7%BC" target="_blank" rel="noopener">부산포커스 연재</a>. 요약과 영상은 칼럼을 바탕으로 AI(Claude)로 만들었습니다.</div></footer>
+<nav class="nav" aria-label="주 메뉴"><div class="in"><a class="home" href="#top">단산학당</a><a href="#columns">칼럼 영상</a><a href="#classics">고전 영상</a><a href="#books">새 책</a><a class="out" href="https://dansan.co.kr" target="_blank" rel="noopener">공식 홈페이지</a></div></nav>
+<main>
+<section class="hero" id="top"><div class="in"><div><h1>단산학당 영상관</h1><p class="lead">단산 박찬근의 칼럼과 고전을 짧은 영상으로 만납니다.</p><p class="how">금빛 글귀를 누르면 그 글을 풀어 낸 영상이 열립니다.</p></div>
+<div class="leaf"><ol id="leaf" aria-label="글귀로 영상 고르기"></ol></div></div></section>
+<section class="watch" id="watch" aria-label="영상 보기"><div class="in now" id="now"><div class="scr" id="scr"></div><div><p class="kind" id="kind"></p><h2 id="t">영상을 불러오는 중입니다</h2><p class="sum" id="s"></p><dl id="h"></dl><div class="go"><a class="btn main" id="dl" download hidden>영상 다운로드</a><a class="btn" id="src" target="_blank" rel="noopener" hidden></a><button class="btn" id="cp" type="button">링크 복사</button></div><p class="say" id="say" role="status"></p></div></div></section>
+<section class="light sec" id="columns"><div class="in"><div class="top"><div><h2>칼럼 영상</h2><p>부산포커스에 연재하는 칼럼을 1분 남짓한 수묵 영상으로 옮겼습니다.</p></div><input id="q" type="search" aria-label="칼럼 영상 찾기" placeholder="제목이나 한자로 찾기"></div><ul class="grid" id="cols"></ul><p id="none" hidden>찾는 영상이 없습니다. 다른 낱말로 찾아보세요.</p><button class="btn more" id="more" type="button" hidden>칼럼 영상 모두 보기</button></div></section>
+<section class="light" id="classics"><div class="in"><div class="line sec"><div class="top"><div><h2>고전 영상</h2><p>논어를 첫 장부터 한 편씩 영상으로 옮기고 있습니다.</p></div></div><ol class="parts" id="parts" aria-label="논어 스무 편"></ol><ul class="grid vids" id="cls"></ul></div></div></section>
+<section class="books light sec" id="books"><div class="in"><div class="top"><div><h2>새 책</h2><p>책을 누르면 서점으로 갑니다. 실제 표지는 서점에서 볼 수 있습니다.</p></div></div><ul class="grid promo" id="promo" hidden></ul><ul class="shelf" id="shelf"></ul></div></section>
+<section class="sec link"><div class="in"><div><h2>더 깊이 배우고 싶다면</h2><p>전체 강의와 원문, 펴낸 책 목록, 강좌 신청은 단산학당 공식 홈페이지에 있습니다.</p></div><div class="go"><a class="btn main" href="https://dansan.co.kr" target="_blank" rel="noopener">공식 홈페이지</a><a class="btn" href="https://www.youtube.com/@DansanAcademy" target="_blank" rel="noopener">유튜브 채널</a></div></div></section>
+</main>
+<footer><div class="in">칼럼 글은 단산 박찬근, <a href="https://m.pusanfocus.com/b.html?n_n=%EB%8B%A8%EC%82%B0%EB%B0%95%EC%B0%AC%EA%B7%BC" target="_blank" rel="noopener">부산포커스 연재</a>입니다. 칼럼의 요약과 영상은 글을 바탕으로 AI(Claude)로 만들었습니다.</div></footer>
 <script>{
-const $=i=>document.getElementById(i),day=d=>{const[y,m,a]=d.split('-');return`${y}년 ${+m}월 ${+a}일`};let all=[],cur,dls=null;
-const art=!!window.claude;
-const name=c=>c.date+' '+c.title.replace(/[\\/:*?"<>|]/g,'')+'.mp4';
-function show(c,play,push){cur=c;$('d').textContent=day(c.date);$('d').dateTime=c.date;$('t').textContent=c.title;$('s').textContent=c.summary;$('say').textContent='';
- $('h').replaceChildren(...c.hanja.flatMap(([a,b,m])=>{const t=document.createElement('dt'),d=document.createElement('dd');t.lang='zh-Hant';t.textContent=a;d.textContent=b+'. '+m;return[t,d]}));
- $('v').poster='posters/'+c.file+'.jpg';if(c.soon)$('v').removeAttribute('src');else $('v').src='videos/'+c.file+'.mp4';$('dl').href='videos/'+c.file+'.mp4';$('dl').download=name(c);$('src').href='https://m.pusanfocus.com/a.html?uid='+(+c.uid);
- document.querySelectorAll('#g button').forEach(b=>b.setAttribute('aria-current',b.dataset.u==c.uid));
- $('dl').hidden=!!c.soon;if(c.soon)$('say').textContent='이 칼럼의 영상은 올리는 중입니다.';if(push){location.hash='c'+c.uid;scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}if(play&&!c.soon)$('v').play().catch(()=>{})}
-function grid(q=''){const w=q.trim().toLowerCase(),L=all.filter(c=>!w||[c.title,c.summary,c.date,...c.hanja.flat()].join(' ').toLowerCase().includes(w));$('none').hidden=!!L.length;
- $('g').replaceChildren(...L.map(c=>{const l=document.createElement('li'),b=document.createElement('button'),i=new Image,t=document.createElement('time'),s=document.createElement('b');i.src='posters/'+c.file+'.jpg';i.alt='';i.loading='lazy';t.textContent=day(c.date);s.textContent=c.title;b.type='button';b.dataset.u=c.uid;b.setAttribute('aria-current',c===cur);b.onclick=()=>show(c,1,1);b.append(i,t,s);l.append(b);return l}))}
-const byHash=()=>all.find(c=>'#c'+c.uid===location.hash);
-$('q').oninput=e=>grid(e.target.value);addEventListener('hashchange',()=>{const c=byHash();if(c&&c!==cur)show(c)});
-$('cp').onclick=()=>navigator.clipboard.writeText(location.href.split('#')[0]+'#c'+cur.uid).then(()=>$('say').textContent='이 칼럼의 링크를 복사했습니다.',()=>$('say').textContent='복사하지 못했습니다. 주소창의 주소를 복사해 주세요.');
-if(art){$('cp').hidden=true;$('cp').style.display='none';$('dl').style.display='none';window.claude.use('downloads').then(d=>{if(d){dls=d;$('dl').style.display=''}})}
-$('dl').onclick=async e=>{if(!art)return;e.preventDefault();if(!dls)return;const c=cur;$('say').textContent='영상을 준비하고 있습니다.';try{const b=await(await fetch('videos/'+c.file+'.mp4')).blob();await dls.save({filename:name(c),data:b});$('say').textContent='내려받기를 시작했습니다.'}catch(x){$('say').textContent='내려받지 못했습니다. 다시 눌러 주세요.'}};
-fetch('columns.json').then(r=>r.json()).then(j=>{all=j.sort((a,b)=>b.date.localeCompare(a.date)||b.uid-a.uid);$('n').textContent='전체 칼럼 '+all.length+'편';show(byHash()||all[0]);grid()}).catch(()=>$('t').textContent='칼럼 목록을 불러오지 못했습니다. 새로고침해 주세요.')
+const $=i=>document.getElementById(i),el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+const day=d=>{const[y,m,a]=d.split('-');return`${y}년 ${+m}월 ${+a}일`};
+const get=f=>fetch(f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw f;return r.json()});
+const PARTS='學而 학이,爲政 위정,八佾 팔일,里仁 이인,公冶長 공야장,雍也 옹야,述而 술이,泰伯 태백,子罕 자한,鄕黨 향당,先進 선진,顔淵 안연,子路 자로,憲問 헌문,衛靈公 위령공,季氏 계씨,陽貨 양화,微子 미자,子張 자장,堯曰 요왈'.split(',').map(x=>x.split(' '));
+const LIMIT=10;let cols=[],items=[],cur=null,open=false;
+const key=x=>x.type==='column'?'c'+x.uid:'v-'+x.id;
+const thumb=x=>x.youtube&&!x.file?'https://i.ytimg.com/vi/'+x.youtube+'/hqdefault.jpg':'posters/'+x.file+'.jpg';
+const label={column:x=>'칼럼 영상, '+day(x.date),classic:x=>(x.file?'고전 영상':'원본 강의')+(x.book?', '+x.book:''),book:x=>'책 소개'+(x.book?', '+x.book:'')};
+function screen(x,play){const s=$('scr');
+ if(x.file){const v=el('video',{controls:true,playsInline:true,preload:'metadata',poster:thumb(x)});if(!x.soon)v.src='videos/'+x.file+'.mp4';s.replaceChildren(v);if(play&&!x.soon)v.play().catch(()=>{});return}
+ const run=()=>s.replaceChildren(el('iframe',{src:'https://www.youtube-nocookie.com/embed/'+x.youtube+'?autoplay=1&rel=0',title:x.title,allow:'autoplay; encrypted-media; picture-in-picture; fullscreen',allowFullscreen:true,referrerPolicy:'strict-origin-when-cross-origin'}));
+ if(play)run();else s.replaceChildren(el('button',{className:'yt',type:'button',onclick:run},el('img',{src:thumb(x),alt:''}),el('span',{textContent:'강의 재생'})))}
+function show(x,user){cur=x;$('now').classList.toggle('wide',!x.file||!!x.wide);screen(x,user);
+ $('kind').textContent=label[x.type](x);$('t').textContent=x.title;$('s').textContent=x.summary||'';
+ $('h').replaceChildren(...(x.hanja||[]).flatMap(([a,b,m])=>[el('dt',{lang:'zh-Hant',textContent:a}),el('dd',{textContent:b+'. '+m})]));
+ const d=$('dl');d.hidden=!x.file||!!x.soon;if(x.file){d.href='videos/'+x.file+'.mp4';d.download=(x.date?x.date+' ':'')+x.title.replace(/[\\/:*?"<>|]/g,'')+'.mp4'}
+ const l=x.type==='column'?['https://m.pusanfocus.com/a.html?uid='+(+x.uid),'칼럼 원문 읽기']:x.youtube?['https://www.youtube.com/watch?v='+x.youtube,x.file?'원본 강의 듣기':'유튜브에서 보기']:x.link?[x.link,x.linkText||'자세히 보기']:null;
+ $('src').hidden=!l;if(l){$('src').href=l[0];$('src').textContent=l[1]}
+ $('say').textContent=x.soon?'이 영상은 올리는 중입니다.':'';
+ document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-current',b.dataset.k===key(x)));
+ if(user){history.pushState(null,'','#'+key(x));$('watch').scrollIntoView()}}
+const card=x=>{const b=el('button',{className:'card',type:'button',onclick:()=>show(x,true)},el('img',{src:thumb(x),alt:'',loading:'lazy'}));if(x.date)b.append(el('time',{textContent:day(x.date)}));b.append(el('b',{textContent:x.title}));b.dataset.k=key(x);b.setAttribute('aria-current',x===cur);return el('li',{},b)};
+function grid(){const w=$('q').value.trim().toLowerCase(),L=cols.filter(c=>!w||[c.title,c.summary,c.date,...c.hanja.flat()].join(' ').toLowerCase().includes(w)),cut=!w&&!open&&L.length>LIMIT;
+ $('cols').replaceChildren(...(cut?L.slice(0,LIMIT):L).map(card));$('none').hidden=!!L.length;$('more').hidden=!cut;$('more').textContent='칼럼 영상 '+L.length+'편 모두 보기'}
+function leaf(){const word=x=>{const p=(x.hanja||[]).map(h=>h[0].split(' ')[0]);return p.find(a=>a.length<=5)||(p[0]||'').slice(0,6)};
+ const n=innerWidth<=760?7:10,first=items.find(x=>x.type==='classic'),L=cols.slice(0,first?n-1:n);if(first)L.push(first);
+ $('leaf').replaceChildren(...L.map(x=>{const b=el('button',{type:'button',lang:'zh-Hant',textContent:word(x),onclick:()=>show(x,true)});b.setAttribute('aria-label',x.title);b.title=x.title;b.dataset.k=key(x);b.setAttribute('aria-current',x===cur);return el('li',{},b)}))}
+const byHash=()=>[...cols,...items].find(x=>'#'+key(x)===location.hash);
+$('q').oninput=grid;$('more').onclick=()=>{open=true;grid();$('cols').children[LIMIT]?.querySelector('button').focus()};
+addEventListener('popstate',()=>{const x=byHash();if(x&&x!==cur){show(x);$('watch').scrollIntoView()}});
+let nar=innerWidth<=760;addEventListener('resize',()=>{if(nar!==(innerWidth<=760)){nar=!nar;leaf()}});
+$('cp').onclick=()=>navigator.clipboard.writeText(location.href.split('#')[0]+'#'+key(cur)).then(()=>$('say').textContent='이 영상의 링크를 복사했습니다.',()=>$('say').textContent='복사하지 못했습니다. 주소창의 주소를 복사해 주세요.');
+let part=null;
+function classics(){const C=items.filter(x=>x.type==='classic'),N=C.filter(x=>x.book==='논어');
+ $('parts').replaceChildren(...PARTS.map(([h,k])=>{const n=N.filter(x=>x.part===h).length,box=[el('b',{lang:'zh-Hant',textContent:h}),k];
+  if(!n)return el('li',{},el('span',{},...box));const b=el('button',{type:'button',onclick:()=>{part=part===h?null:h;classics();[...$('parts').querySelectorAll('button')].find(y=>y.firstChild.textContent===h).focus()}},...box);b.setAttribute('aria-pressed',part===h);b.setAttribute('aria-label',k+'편 영상 '+n+'개 보기');return el('li',{},b)}));
+ $('cls').replaceChildren(...(part?N.filter(x=>x.part===part):C).map(card))}
+get('books.json').then(B=>$('shelf').append(...B.map(b=>{const i=el('i',{textContent:b.label}),c=el('span',{className:'cover'},i);c.dataset.g=b.group;c.setAttribute('aria-hidden','true');return el('li',{},el('a',{href:b.url,target:'_blank',rel:'noopener'},c,el('b',{textContent:b.title}),el('small',{textContent:b.sub}),el('small',{textContent:b.publisher})))}))).catch(()=>{});
+Promise.all([get('columns.json').catch(()=>[]),get('contents.json').catch(()=>[])]).then(([c,v])=>{
+ cols=c.map(x=>({...x,type:'column'})).sort((a,b)=>b.date.localeCompare(a.date)||b.uid-a.uid);items=v;
+ if(!cols.length&&!items.length){$('t').textContent='영상 목록을 불러오지 못했습니다. 새로고침해 주세요.';return}
+ const h=byHash();show(h||cols[0]||items[0]);grid();leaf();
+ classics();
+ const p=items.filter(x=>x.type==='book');if(p.length){$('promo').append(...p.map(card));$('promo').hidden=false}
+ if(h)$('watch').scrollIntoView();else if(location.hash)document.querySelector(location.hash)?.scrollIntoView()});
 }</script></body></html>
