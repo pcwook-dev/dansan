@@ -320,6 +320,23 @@
     "soon": true
   },
   {
+    "id": "maengja-jojang",
+    "type": "classic",
+    "book": "맹자",
+    "title": "공손추 상 2장, 싹을 뽑아 올린 농부",
+    "summary": "싹이 더디 자란다고 뽑아 올린 농부 이야기입니다. 잊지 않고 돌보되 억지로 서두르지 말라는 맹자의 말을 쉽게 풀었습니다.",
+    "hanja": [
+      [
+        "心勿忘 勿助長",
+        "심물망 물조장",
+        "마음에서 잊지도 말고 억지로 자라게 하지도 말라"
+      ]
+    ],
+    "file": "maengja-jojang",
+    "youtube": "M0eHlRmoxww",
+    "date": "2027-01-01"
+  },
+  {
     "id": "maengja-yanghyewang-1",
     "type": "classic",
     "title": "양혜왕 상 1장, 왕께서는 왜 하필 이익을 말씀하십니까",
@@ -337,17 +354,41 @@
   {
     "id": "daehak-gyeong-1",
     "type": "classic",
-    "title": "경1장, 대학의 길은 밝은 덕을 밝히는 데 있다",
+    "title": "경1장, 밝은 덕을 밝힌다",
     "book": "대학",
     "youtube": "fhFolqTRYSk",
     "hanja": [
       [
         "大學之道 在明明德",
         "대학지도 재명명덕",
-        "대학의 길은 밝은 덕을 밝히는 데 있다"
+        "큰 배움의 길은 밝은 덕을 밝히는 데 있다"
       ]
     ],
-    "soon": true
+    "summary": "먼지 쌓인 거울도 닦으면 다시 빛납니다. 타고난 밝은 마음을 되찾는 것이 큰 배움이라는 대학의 첫 문장입니다.",
+    "file": "daehak-myeongdeok",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "jungyong-haengwon",
+    "type": "classic",
+    "book": "중용",
+    "title": "15장, 먼 길도 가까운 데서 시작한다",
+    "summary": "높은 산도 발밑에서 오르기 시작합니다. 먼 길의 출발점은 가장 가까운 집이라는 중용의 말을 쉽게 풀었습니다.",
+    "hanja": [
+      [
+        "行遠必自邇",
+        "행원필자이",
+        "멀리 가려면 가까운 데서 시작한다"
+      ],
+      [
+        "登高必自卑",
+        "등고필자비",
+        "높이 오르려면 낮은 데서 시작한다"
+      ]
+    ],
+    "file": "jungyong-haengwon",
+    "youtube": "YxnKMV62H94",
+    "date": "2027-01-01"
   },
   {
     "id": "jungyong-1",
@@ -365,6 +406,23 @@
     "soon": true
   },
   {
+    "id": "sigyeong-gaepung",
+    "type": "classic",
+    "book": "시경",
+    "title": "패풍 개풍, 어머니라는 따뜻한 바람",
+    "summary": "따뜻한 남풍이 어린 새순을 키우듯 자식을 기르신 어머니를 노래한 시입니다. 자식들이 스스로를 돌아보는 마음을 담았습니다.",
+    "hanja": [
+      [
+        "凱風自南 吹彼棘心",
+        "개풍자남 취피극심",
+        "따스한 바람 남쪽에서 불어와 대추나무 새순에 부네"
+      ]
+    ],
+    "file": "sigyeong-gaepung",
+    "youtube": "8l7tUP7hBwI",
+    "date": "2027-01-01"
+  },
+  {
     "id": "sigyeong-gwanjeo",
     "type": "classic",
     "title": "주남 관저, 강 섬에서 짝을 부르는 물수리",
@@ -378,6 +436,23 @@
       ]
     ],
     "soon": true
+  },
+  {
+    "id": "seogyeong-dosim",
+    "type": "classic",
+    "book": "서경",
+    "title": "대우모, 흔들리는 마음과 희미한 빛",
+    "summary": "하고 싶은 대로 하자는 큰 목소리와 바른 길로 가자는 작은 목소리. 그 작은 빛을 지키는 법을 서경에서 찾아봅니다.",
+    "hanja": [
+      [
+        "人心惟危 道心惟微",
+        "인심유위 도심유미",
+        "사람의 마음은 위태롭고 도의 마음은 희미하다"
+      ]
+    ],
+    "file": "seogyeong-dosim",
+    "youtube": "yI5mtd69b6g",
+    "date": "2027-01-01"
   },
   {
     "id": "seogyeong-yojeon",
