@@ -19,4 +19,5 @@ https://pcwook-dev.github.io/dansan/
 - `file`: `videos/이름.mp4`(25MB 이하)와 `posters/이름.jpg`(9:16)의 이름. 가로 영상이면 `"wide": true`를 더합니다.
 - `youtube`: 영상 ID. `file`이 있으면 "원본 강의 듣기" 단추가 되고, 없으면 이 영상을 재생합니다.
 - `soon`: `true`이면 아직 준비 중인 영상이라 목록에 나오지 않습니다.
-- 선택: `date`(2027-01-05), `link`와 `linkText`(책 구매 링크 등)
+- `date`: 올린 날(2027-01-05). 첫 화면 '최근 올린 영상'에 최신 고전·책 영상 두 편이 칼럼보다 먼저 나옵니다.
+- 선택: `link`와 `linkText`(책 구매 링크 등)
