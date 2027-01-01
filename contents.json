@@ -27,5 +27,380 @@
     "no": "1장",
     "file": "noneo-hagi-1",
     "date": "2027-01-01"
+  },
+  {
+    "id": "noneo-hagi-2",
+    "type": "classic",
+    "title": "학이편 2장, 뿌리가 서야 길이 생긴다",
+    "book": "논어",
+    "youtube": "wlvmZHwsjOo",
+    "hanja": [
+      [
+        "君子務本",
+        "군자무본",
+        "군자는 근본에 힘쓴다"
+      ]
+    ],
+    "part": "學而",
+    "no": "2장",
+    "soon": true
+  },
+  {
+    "id": "noneo-hagi-3",
+    "type": "classic",
+    "title": "학이편 3장, 번지르르한 말, 꾸민 얼굴",
+    "book": "논어",
+    "youtube": "HZfIqIkU5_A",
+    "hanja": [
+      [
+        "巧言令色",
+        "교언영색",
+        "번지르르한 말과 꾸민 얼굴"
+      ]
+    ],
+    "part": "學而",
+    "no": "3장",
+    "soon": true
+  },
+  {
+    "id": "noneo-hagi-4",
+    "type": "classic",
+    "title": "학이편 4장, 증자의 세 가지 성찰",
+    "book": "논어",
+    "youtube": "R6UBMZICysU",
+    "hanja": [
+      [
+        "吾日三省吾身",
+        "오일삼성오신",
+        "나는 날마다 세 가지로 나를 돌아본다"
+      ]
+    ],
+    "part": "學而",
+    "no": "4장",
+    "soon": true
+  },
+  {
+    "id": "noneo-hagi-5",
+    "type": "classic",
+    "title": "학이편 5장, 아껴 쓰고 사람을 아껴라",
+    "book": "논어",
+    "youtube": "3Pik8byoUHY",
+    "hanja": [
+      [
+        "節用而愛人",
+        "절용이애인",
+        "아껴 쓰고 사람을 아낀다"
+      ]
+    ],
+    "part": "學而",
+    "no": "5장",
+    "soon": true
+  },
+  {
+    "id": "noneo-hagi-6",
+    "type": "classic",
+    "title": "학이편 6장, 할 일 다 하고 힘이 남거든 배워라",
+    "book": "논어",
+    "youtube": "YBrUQlY4C8I",
+    "hanja": [
+      [
+        "行有餘力 則以學文",
+        "행유여력 즉이학문",
+        "행하고 남은 힘이 있으면 글을 배운다"
+      ]
+    ],
+    "part": "學而",
+    "no": "6장",
+    "soon": true
+  },
+  {
+    "id": "noneo-hagi-7",
+    "type": "classic",
+    "title": "학이편 7장, 어진 이를 좋아하기를 미인 좋아하듯",
+    "book": "논어",
+    "youtube": "ny-vW2N17as",
+    "hanja": [
+      [
+        "賢賢易色",
+        "현현역색",
+        "어진 이를 좋아하기를 미인 좋아하듯 한다"
+      ]
+    ],
+    "part": "學而",
+    "no": "7장",
+    "soon": true
+  },
+  {
+    "id": "noneo-hagi-8",
+    "type": "classic",
+    "title": "학이편 8장, 무게가 없으면 위엄도 없다",
+    "book": "논어",
+    "youtube": "9L95pgrJR70",
+    "hanja": [
+      [
+        "君子不重則不威",
+        "군자부중즉불위",
+        "군자가 무겁지 않으면 위엄이 없다"
+      ]
+    ],
+    "part": "學而",
+    "no": "8장",
+    "soon": true
+  },
+  {
+    "id": "noneo-hagi-9",
+    "type": "classic",
+    "title": "학이편 9장, 마지막을 삼가고 먼 조상을 기린다",
+    "book": "논어",
+    "youtube": "C_hj_TFbfTA",
+    "hanja": [
+      [
+        "愼終追遠",
+        "신종추원",
+        "마지막을 삼가고 먼 조상을 기린다"
+      ]
+    ],
+    "part": "學而",
+    "no": "9장",
+    "soon": true
+  },
+  {
+    "id": "noneo-hagi-10",
+    "type": "classic",
+    "title": "학이편 10장, 따뜻하고 어질고 공손하고 검소하고 겸손하게",
+    "book": "논어",
+    "youtube": "O1SbbJACXCQ",
+    "hanja": [
+      [
+        "溫良恭儉讓",
+        "온량공검양",
+        "따뜻하고 어질고 공손하고 검소하고 겸손하다"
+      ]
+    ],
+    "part": "學而",
+    "no": "10장",
+    "soon": true
+  },
+  {
+    "id": "noneo-hagi-11",
+    "type": "classic",
+    "title": "학이편 11장, 아버지 살아 계실 땐 그 뜻을 본다",
+    "book": "논어",
+    "youtube": "fncPgy5SqiM",
+    "hanja": [
+      [
+        "父在觀其志",
+        "부재관기지",
+        "아버지가 살아 계실 때는 그 뜻을 본다"
+      ]
+    ],
+    "part": "學而",
+    "no": "11장",
+    "soon": true
+  },
+  {
+    "id": "noneo-hagi-12",
+    "type": "classic",
+    "title": "학이편 12장, 예의 쓰임은 어울림이 으뜸",
+    "book": "논어",
+    "youtube": "HE0cl-2K-v8",
+    "hanja": [
+      [
+        "禮之用 和爲貴",
+        "예지용 화위귀",
+        "예의 쓰임은 어울림을 귀하게 여긴다"
+      ]
+    ],
+    "part": "學而",
+    "no": "12장",
+    "soon": true
+  },
+  {
+    "id": "noneo-hagi-13",
+    "type": "classic",
+    "title": "학이편 13장, 지킬 수 있는 약속만 하라",
+    "book": "논어",
+    "youtube": "L2IRpSEgjxE",
+    "hanja": [
+      [
+        "信近於義",
+        "신근어의",
+        "약속이 의로움에 가까워야 한다"
+      ]
+    ],
+    "part": "學而",
+    "no": "13장",
+    "soon": true
+  },
+  {
+    "id": "noneo-hagi-14",
+    "type": "classic",
+    "title": "학이편 14장, 일은 재빠르게, 말은 조심스럽게",
+    "book": "논어",
+    "youtube": "vVFr08sKW_I",
+    "hanja": [
+      [
+        "敏於事而愼於言",
+        "민어사이신어언",
+        "일에는 재빠르고 말에는 조심한다"
+      ]
+    ],
+    "part": "學而",
+    "no": "14장",
+    "soon": true
+  },
+  {
+    "id": "noneo-hagi-15",
+    "type": "classic",
+    "title": "학이편 15장, 가난해도 즐겁고, 넉넉해도 예를 좋아한다",
+    "book": "논어",
+    "youtube": "1fEZsdJpDk8",
+    "hanja": [
+      [
+        "貧而樂 富而好禮",
+        "빈이락 부이호례",
+        "가난해도 즐거워하고 넉넉해도 예를 좋아한다"
+      ]
+    ],
+    "part": "學而",
+    "no": "15장",
+    "soon": true
+  },
+  {
+    "id": "noneo-hagi-16",
+    "type": "classic",
+    "title": "학이편 16장, 남이 나를 몰라줄까 걱정 말고 내가 남을 알아라",
+    "book": "논어",
+    "youtube": "m5AI_XCIFuA",
+    "hanja": [
+      [
+        "不患人之不己知",
+        "불환인지불기지",
+        "남이 나를 알아주지 않음을 걱정하지 않는다"
+      ]
+    ],
+    "part": "學而",
+    "no": "16장",
+    "soon": true
+  },
+  {
+    "id": "maengja-yanghyewang-1",
+    "type": "classic",
+    "title": "양혜왕 상 1장, 왕께서는 왜 하필 이익을 말씀하십니까",
+    "book": "맹자",
+    "youtube": "aWCBrOPZ5vI",
+    "hanja": [
+      [
+        "王何必曰利",
+        "왕하필왈리",
+        "왕께서는 왜 하필 이익을 말씀하십니까"
+      ]
+    ],
+    "soon": true
+  },
+  {
+    "id": "daehak-gyeong-1",
+    "type": "classic",
+    "title": "경1장, 대학의 길은 밝은 덕을 밝히는 데 있다",
+    "book": "대학",
+    "youtube": "fhFolqTRYSk",
+    "hanja": [
+      [
+        "大學之道 在明明德",
+        "대학지도 재명명덕",
+        "대학의 길은 밝은 덕을 밝히는 데 있다"
+      ]
+    ],
+    "soon": true
+  },
+  {
+    "id": "jungyong-1",
+    "type": "classic",
+    "title": "1장, 하늘이 내려 준 것을 본성이라 한다",
+    "book": "중용",
+    "youtube": "84v5hcetfjI",
+    "hanja": [
+      [
+        "天命之謂性",
+        "천명지위성",
+        "하늘이 내려 준 것을 본성이라 한다"
+      ]
+    ],
+    "soon": true
+  },
+  {
+    "id": "sigyeong-gwanjeo",
+    "type": "classic",
+    "title": "주남 관저, 강 섬에서 짝을 부르는 물수리",
+    "book": "시경",
+    "youtube": "l8Ygr6jptu0",
+    "hanja": [
+      [
+        "關關雎鳩 在河之洲",
+        "관관저구 재하지주",
+        "꾸욱꾸욱 물수리가 강 섬에 있다"
+      ]
+    ],
+    "soon": true
+  },
+  {
+    "id": "seogyeong-yojeon",
+    "type": "classic",
+    "title": "요전, 옛 요임금을 상고해 보니",
+    "book": "서경",
+    "youtube": "c32NJc-RofI",
+    "hanja": [
+      [
+        "曰若稽古帝堯",
+        "왈약계고제요",
+        "옛 요임금을 상고해 본다"
+      ]
+    ],
+    "soon": true
+  },
+  {
+    "id": "juyeok-1",
+    "type": "classic",
+    "title": "주역이 삶을 변화시키는 순간",
+    "book": "주역",
+    "youtube": "iYPyQKQgZE0",
+    "hanja": [
+      [
+        "周易",
+        "주역",
+        "변화의 이치를 담은 책"
+      ]
+    ],
+    "soon": true
+  },
+  {
+    "id": "cheonjamun-1",
+    "type": "classic",
+    "title": "천자문 강독, 첫 시간",
+    "book": "천자문",
+    "youtube": "gXiWUbgyPV4",
+    "hanja": [
+      [
+        "天地玄黃",
+        "천지현황",
+        "하늘은 검고 땅은 누르다"
+      ]
+    ],
+    "soon": true
+  },
+  {
+    "id": "hansi-libaek-1",
+    "type": "classic",
+    "title": "이백, 산속에서 은자와 술을 마시며",
+    "book": "한시",
+    "youtube": "eCqI11bLblE",
+    "hanja": [
+      [
+        "山中與幽人對酌",
+        "산중여유인대작",
+        "산속에서 은자와 마주 앉아 술을 마신다"
+      ]
+    ],
+    "soon": true
   }
 ]
