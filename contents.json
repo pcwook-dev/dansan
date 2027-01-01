@@ -468,6 +468,23 @@
     "date": "2027-01-02"
   },
   {
+    "id": "seogyeong-jinseo",
+    "type": "classic",
+    "book": "서경",
+    "title": "진서, 남의 재주를 내 것처럼 기뻐하는 사람",
+    "summary": "다른 재주는 없어도 남의 재주를 제 것처럼 기뻐하는 사람. 그런 사람이 백성을 지킨다는 서경의 말을 쉽게 풀었습니다.",
+    "hanja": [
+      [
+        "人之有技 若己有之",
+        "인지유기 약기유지",
+        "남이 가진 재주를 내가 가진 듯이 좋아한다"
+      ]
+    ],
+    "file": "seogyeong-jinseo",
+    "youtube": "0F-nO0RYiBY",
+    "date": "2027-01-02"
+  },
+  {
     "id": "seogyeong-dosim",
     "type": "classic",
     "book": "서경",
@@ -547,6 +564,28 @@
     "soon": true
   },
   {
+    "id": "hansi-sanjung",
+    "type": "classic",
+    "book": "한시",
+    "title": "이백의 산중문답, 왜 산에 사느냐고 묻기에",
+    "summary": "왜 산에 사느냐는 물음에 이백은 웃기만 합니다. 복사꽃이 물에 떠가는 산속 별천지를 그린 시입니다.",
+    "hanja": [
+      [
+        "問余何意棲碧山 笑而不答心自閑",
+        "문여하의서벽산 소이부답심자한",
+        "왜 푸른 산에 사느냐 묻기에 웃고 대답하지 않으니 마음 절로 한가롭네"
+      ],
+      [
+        "桃花流水窅然去 別有天地非人間",
+        "도화유수요연거 별유천지비인간",
+        "복사꽃 물에 떠서 아득히 흘러가니 인간 세상 아닌 별천지라네"
+      ]
+    ],
+    "file": "hansi-sanjung",
+    "youtube": "igH6gMRakZw",
+    "date": "2027-01-02"
+  },
+  {
     "id": "hansi-chunhyo",
     "type": "classic",
     "book": "한시",
@@ -584,6 +623,23 @@
     "soon": true
   },
   {
+    "id": "myeongsim-in",
+    "type": "classic",
+    "book": "명심보감",
+    "title": "계성편, 한때의 화를 참으면",
+    "summary": "참을 인 자를 집 안 곳곳에 써 붙인 산골 사람 이야기입니다. 한때의 화를 참으면 백 날의 근심을 면한다는 명심보감의 말입니다.",
+    "hanja": [
+      [
+        "忍一時之忿 免百日之憂",
+        "인일시지분 면백일지우",
+        "한때의 화를 참으면 백 날의 근심을 면한다"
+      ]
+    ],
+    "file": "myeongsim-in",
+    "youtube": "KfjQV7AE7Ks",
+    "date": "2027-01-02"
+  },
+  {
     "id": "myeongsim-okbultak",
     "type": "classic",
     "book": "명심보감",
@@ -599,6 +655,23 @@
     "file": "myeongsim-okbultak",
     "youtube": "f4okpksMSU0",
     "date": "2027-01-01"
+  },
+  {
+    "id": "gyeongmong-simji",
+    "type": "classic",
+    "book": "격몽요결",
+    "title": "입지장, 마음은 바꿀 수 있다",
+    "summary": "얼굴과 힘과 키는 마음대로 바꿀 수 없지만 마음과 뜻은 바꿀 수 있습니다. 노력할수록 넓어지고 깊어진다는 율곡의 가르침입니다.",
+    "hanja": [
+      [
+        "可以變愚爲智 變不肖爲賢",
+        "가이변우위지 변불초위현",
+        "어리석음을 지혜로 못남을 어짊으로 바꿀 수 있다"
+      ]
+    ],
+    "file": "gyeongmong-simji",
+    "youtube": "iG6aXGfjB98",
+    "date": "2027-01-02"
   },
   {
     "id": "gyeongmong-ipji",
@@ -652,6 +725,23 @@
     "date": "2027-01-01"
   },
   {
+    "id": "chugu-dal",
+    "type": "classic",
+    "book": "추구집",
+    "title": "월위대장군, 달은 대장군 별은 백만 군사",
+    "summary": "밤하늘의 달을 대장군에, 별을 백만 군사에 빗댄 구절입니다. 저마다 자기 별이 있다고 여긴 옛사람의 마음을 들려줍니다.",
+    "hanja": [
+      [
+        "月爲大將軍 星作百萬師",
+        "월위대장군 성작백만사",
+        "달은 대장군이 되고 별은 백만 군사가 되네"
+      ]
+    ],
+    "file": "chugu-dal",
+    "youtube": "y5OC5cGJfGI",
+    "date": "2027-01-02"
+  },
+  {
     "id": "chugu-seongha",
     "type": "classic",
     "book": "추구집",
@@ -667,6 +757,23 @@
     "file": "chugu-seongha",
     "youtube": "x7LPcXblaOY",
     "date": "2027-01-01"
+  },
+  {
+    "id": "dongmong-oryun",
+    "type": "classic",
+    "book": "동몽선습",
+    "title": "첫머리, 사람이 귀한 까닭",
+    "summary": "사람이 귀한 까닭은 오륜이 있기 때문입니다. 가르침은 본래 가진 마음을 이끌어 내는 일이라는 이야기를 담았습니다.",
+    "hanja": [
+      [
+        "所貴乎人者 以其有五倫也",
+        "소귀호인자 이기유오륜야",
+        "사람이 귀한 까닭은 다섯 가지 도리가 있기 때문이다"
+      ]
+    ],
+    "file": "dongmong-oryun",
+    "youtube": "drhUGM7JcmQ",
+    "date": "2027-01-02"
   },
   {
     "id": "dongmong-buja",
