@@ -517,6 +517,23 @@
     "soon": true
   },
   {
+    "id": "juyeok-jeokseon",
+    "type": "classic",
+    "book": "주역",
+    "title": "곤괘, 착한 일을 쌓은 집에는 경사가 남는다",
+    "summary": "좋은 일에도 나쁜 일에도 이자가 붙습니다. 서리가 얼음이 되듯 조금씩 쌓여 자손에게까지 이어진다는 주역의 말입니다.",
+    "hanja": [
+      [
+        "積善之家 必有餘慶",
+        "적선지가 필유여경",
+        "착한 일을 쌓은 집에는 반드시 남는 경사가 있다"
+      ]
+    ],
+    "file": "juyeok-jeokseon",
+    "youtube": "ZcA3wUYl5og",
+    "date": "2027-01-02"
+  },
+  {
     "id": "juyeok-gyeom",
     "type": "classic",
     "book": "주역",
@@ -691,6 +708,23 @@
     "date": "2027-01-01"
   },
   {
+    "id": "gomun-cheollima",
+    "type": "classic",
+    "book": "고문진보",
+    "title": "한유의 잡설, 천리마를 알아보는 눈",
+    "summary": "하루 천 리를 달리는 말도 알아보는 사람이 없으면 마구간에서 늙어 갑니다. 알아주는 눈의 소중함을 말한 한유의 글입니다.",
+    "hanja": [
+      [
+        "千里馬常有 而伯樂不常有",
+        "천리마상유 이백락불상유",
+        "천리마는 늘 있지만 백락은 늘 있지 않다"
+      ]
+    ],
+    "file": "gomun-cheollima",
+    "youtube": "OqIooZzOcWU",
+    "date": "2027-01-02"
+  },
+  {
     "id": "gomun-aeryeon",
     "type": "classic",
     "book": "고문진보",
@@ -706,6 +740,23 @@
     "file": "gomun-aeryeon",
     "youtube": "c2f83O_40iQ",
     "date": "2027-01-01"
+  },
+  {
+    "id": "tonggam-samok",
+    "type": "classic",
+    "book": "통감절요",
+    "title": "사목지신, 나무를 옮기면 오십 금",
+    "summary": "나무 하나를 옮기면 오십 금을 주겠다. 백성의 믿음을 얻은 다음에야 새 법을 알린 상앙의 이야기입니다.",
+    "hanja": [
+      [
+        "能徙者 予五十金",
+        "능사자 여오십금",
+        "옮기는 사람에게는 오십 금을 주겠다"
+      ]
+    ],
+    "file": "tonggam-samok",
+    "youtube": "sNpSjBi74wU",
+    "date": "2027-01-02"
   },
   {
     "id": "tonggam-imjwa",
@@ -793,6 +844,23 @@
     "date": "2027-01-01"
   },
   {
+    "id": "geunsa-guseul",
+    "type": "classic",
+    "book": "근사록",
+    "title": "위학, 상자만 사고 구슬은 돌려준 사람",
+    "summary": "상자만 사고 구슬은 돌려준 사람처럼, 글만 외우고 뜻을 놓치지는 않나요. 이천 선생이 들려주는 공부 이야기입니다.",
+    "hanja": [
+      [
+        "買櫝 還珠",
+        "매독 환주",
+        "상자만 사고 구슬은 돌려준다"
+      ]
+    ],
+    "file": "geunsa-guseul",
+    "youtube": "o969XElTS1c",
+    "date": "2027-01-02"
+  },
+  {
     "id": "geunsa-seongjeong",
     "type": "classic",
     "book": "근사록",
@@ -808,6 +876,23 @@
     "file": "geunsa-seongjeong",
     "youtube": "9dzo1fxeKqI",
     "date": "2027-01-01"
+  },
+  {
+    "id": "nojang-bungsae",
+    "type": "classic",
+    "book": "노자·장자",
+    "title": "장자의 우화, 메추라기가 붕새를 흉보네",
+    "summary": "작은 늪의 메추라기가 큰 하늘을 나는 붕새를 비웃습니다. 작은 마음으로 세상을 저울질하지 말라는 장자의 우화입니다.",
+    "hanja": [
+      [
+        "小知不及大知 小年不及大年",
+        "소지불급대지 소년불급대년",
+        "작은 앎은 큰 앎에 미치지 못하고 짧은 삶은 긴 삶에 미치지 못한다"
+      ]
+    ],
+    "file": "nojang-bungsae",
+    "youtube": "yATOk1Z_VG8",
+    "date": "2027-01-02"
   },
   {
     "id": "nojang-hojeop",
@@ -827,6 +912,23 @@
     "date": "2027-01-01"
   },
   {
+    "id": "jameon-sajam",
+    "type": "classic",
+    "book": "잠언",
+    "title": "이규보의 사잠, 생각은 천천히 말은 더 천천히",
+    "summary": "불쑥 뱉은 말은 네 마리 말이 끄는 수레도 따라잡지 못합니다. 일하기 전에도 말하기 전에도 한 박자 쉬라는 이규보의 글입니다.",
+    "hanja": [
+      [
+        "思之勿遽 遽則多違",
+        "사지물거 거즉다위",
+        "생각은 서두르지 말라 서두르면 어긋나는 일이 많다"
+      ]
+    ],
+    "file": "jameon-sajam",
+    "youtube": "yp0Z4BIV34A",
+    "date": "2027-01-02"
+  },
+  {
     "id": "jameon-myeonjam",
     "type": "classic",
     "book": "잠언",
@@ -844,6 +946,23 @@
     "date": "2027-01-01"
   },
   {
+    "id": "seongeo-hoesa",
+    "type": "classic",
+    "book": "고사성어",
+    "title": "회사후소, 그림보다 흰 바탕이 먼저",
+    "summary": "그림은 흰 바탕이 갖추어진 뒤에 그립니다. 사람도 꾸밈보다 본바탕이 먼저라는 고사성어 이야기입니다.",
+    "hanja": [
+      [
+        "繪事 後素",
+        "회사 후소",
+        "그림 그리는 일은 바탕이 갖추어진 뒤의 일이다"
+      ]
+    ],
+    "file": "seongeo-hoesa",
+    "youtube": "b87-VPtevNo",
+    "date": "2027-01-02"
+  },
+  {
     "id": "seongeo-imjung",
     "type": "classic",
     "book": "고사성어",
@@ -859,6 +978,28 @@
     "file": "seongeo-imjung",
     "youtube": "jNsYId2jycA",
     "date": "2027-01-01"
+  },
+  {
+    "id": "haeseok-ji",
+    "type": "classic",
+    "book": "한문 해석법",
+    "title": "어조사 지(之), 감잎 이야기로 배우기",
+    "summary": "동산에 가서 크고 두꺼운 감잎을 주워 오너라. 감잎에 글씨를 익히게 한 스승 이야기로 글자 지(之)의 세 가지 뜻을 배웁니다.",
+    "hanja": [
+      [
+        "柿葉之 肥大者",
+        "시엽지 비대자",
+        "감잎이 두껍고 큰 것"
+      ],
+      [
+        "須拾而 藏之",
+        "수습이 장지",
+        "반드시 주워서 그것을 간직하라"
+      ]
+    ],
+    "file": "haeseok-ji",
+    "youtube": "KWqG0M5sTBQ",
+    "date": "2027-01-02"
   },
   {
     "id": "haeseok-i",
