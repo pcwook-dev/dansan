@@ -28,7 +28,7 @@ https://pcwook-dev.github.io/dansan/
 - `title`, `sub`(부제), `about`(한 줄 소개), `cover`(`covers/이름.jpg`, 세로 표지)
 - `status`: `출간 준비 중`처럼 쓰고, 책이 나오면 지웁니다.
 - `link`: 서점 주소. 넣으면 "책 사러 가기" 단추가 생깁니다. 문구는 `linkText`로 바꿉니다.
-- 그 책의 영상이 `contents.json`에 한 편이라도 있어야 화면에 나옵니다.
+- 영상이 아직 없으면 책 소개만 나오고, `contents.json`에 영상을 올리면 그 옆에 함께 나옵니다.
 
 ## 원본 강의 목록 (`lectures/`)
 

@@ -66,7 +66,7 @@ input{font:16px "IBM Plex Sans KR","Noto Sans CJK KR",sans-serif;height:48px;wid
 .book+.book{margin-top:56px;padding-top:56px;border-top:1px solid #b9c0c2}
 .book .cover{display:block;width:150px;box-shadow:0 2px 14px #1e253340;margin-bottom:20px}
 .book h3{font-size:26px;line-height:1.35}.book .info p{color:var(--soft);margin-top:6px;font-size:16px}.book .info .st{color:var(--jade);font-weight:600}
-.book .info .btn{margin-top:18px}.book .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.book .info .btn{margin-top:18px}.book.solo .info{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:20px 28px}.book.solo .info>div{flex:1 1 220px}.book.solo .cover{margin:0}.book .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 .link .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px 40px}.link p{margin-top:8px;max-width:32em}
 .parts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(10,1fr);border-top:1px solid #8c969c;border-left:1px solid #8c969c}
 .parts li{border:1px solid #8c969c;border-width:0 1px 1px 0;display:flex}
@@ -159,10 +159,10 @@ Promise.all([get('columns.json').catch(()=>[]),get('contents.json').catch(()=>[]
  const h=byHash()||await lecHash();if(h)show(h);if(h&&h.book&&IX.some(x=>x.name===h.book))book=h.book;grid();recent();
  classics();
  const P=items.filter(x=>x.type==='book');
- for(const t of [...new Set([...bk.map(b=>b.title),...P.map(x=>x.book)])]){const L=P.filter(x=>x.book===t),b=bk.find(y=>y.title===t)||{title:t};if(!L.length)continue;
+ for(const t of [...new Set([...bk.map(b=>b.title),...P.map(x=>x.book)])]){const L=P.filter(x=>x.book===t),b=bk.find(y=>y.title===t)||{title:t};
   const d=el('div',{},el('h3',{textContent:t}));if(b.sub)d.append(el('p',{textContent:b.sub}));if(b.status)d.append(el('p',{className:'st',textContent:b.status}));if(b.about)d.append(el('p',{textContent:b.about}));if(b.link)d.append(el('a',{className:'btn',href:b.link,target:'_blank',rel:'noopener',textContent:b.linkText||'책 사러 가기'}));
   const f=el('div',{className:'info'});if(b.cover)f.append(el('img',{className:'cover',src:b.cover,alt:t+' 표지',loading:'lazy'}));f.append(d);
-  const u=el('ul',{className:'grid'}),m=el('button',{className:'btn more',type:'button'});list(u,m,L,4,8);$('shelf').append(el('article',{className:'book'},f,el('div',{},u,m)))}
- if(P.length)$('books').hidden=$('nb').hidden=false;
+  const u=el('ul',{className:'grid'}),m=el('button',{className:'btn more',type:'button'});list(u,m,L,4,8);$('shelf').append(el('article',{className:L.length?'book':'book solo'},f,...(L.length?[el('div',{},u,m)]:[])))}
+ if(P.length||bk.length)$('books').hidden=$('nb').hidden=false;
  if(h)$('watch').scrollIntoView();else if(location.hash)document.querySelector(location.hash)?.scrollIntoView()});
 }</script></body></html>
