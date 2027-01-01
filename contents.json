@@ -352,6 +352,23 @@
     "soon": true
   },
   {
+    "id": "daehak-myeongdeok",
+    "type": "classic",
+    "book": "대학",
+    "title": "경1장, 밝은 덕을 밝힌다",
+    "summary": "먼지 쌓인 거울도 닦으면 다시 빛납니다. 타고난 밝은 마음을 되찾는 것이 큰 배움이라는 대학의 첫 문장입니다.",
+    "hanja": [
+      [
+        "大學之道 在明明德",
+        "대학지도 재명명덕",
+        "큰 배움의 길은 밝은 덕을 밝히는 데 있다"
+      ]
+    ],
+    "file": "daehak-myeongdeok",
+    "youtube": "fhFolqTRYSk",
+    "date": "2027-01-01"
+  },
+  {
     "id": "daehak-gyeong-1",
     "type": "classic",
     "title": "경1장, 밝은 덕을 밝힌다",
