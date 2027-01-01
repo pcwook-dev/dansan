@@ -144,7 +144,7 @@ async function classics(){const C=items.filter(x=>x.type==='classic'),no=x=>pars
  const F=C.filter(x=>x.book===(b?b.name:book)).sort((a,c)=>no(a)-no(c));list($('cls'),$('clsmore'),F);
  if(!b){$('lec').hidden=true;return}
  $('yet').hidden=!!F.length;$('yet').textContent=b.name+' 영상은 준비하고 있습니다. 아래 원본 강의로 먼저 만나 보세요.';
- const d=await lec(b.slug);if(b.name!==book)return;$('lec').hidden=!d;if(!d)return;
+ $('lt').textContent=b.name+' 원본 강의 '+b.count+'편';$('rows').replaceChildren();$('rowmore').hidden=true;const d=await lec(b.slug);if(b.name!==book)return;$('lec').hidden=!d;if(!d)return;
  $('lt').textContent=b.name+' 원본 강의 '+b.count+'편';
  const P=d.parts,all=P.flatMap(p=>p[1]);$('pl').hidden=P.length<2;
  $('ps').replaceChildren(new Option('전체',''),...P.map(([n,v],i)=>new Option(n+' ('+v.length+')',i)));
