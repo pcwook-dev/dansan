@@ -78,7 +78,7 @@ input{font:16px "IBM Plex Sans KR","Noto Sans CJK KR",sans-serif;height:48px;wid
 .parts button{cursor:pointer;color:#fff;background:var(--jade)}.parts button[aria-pressed=true]{background:var(--indigo)}.parts button:focus-visible{outline:3px solid #fff;outline-offset:-5px}
 .parts button.later{background:none;color:var(--ink)}.parts button.later:hover{background:#c3ccc9}.parts button.later[aria-pressed=true]{background:var(--indigo);color:#fff}.parts button.later:focus-visible{outline-color:var(--jade)}
 .parts b{display:block;font:700 clamp(20px,2.1vw,26px)/1.5 var(--serif)}.parts+.grid:not(:empty){margin-top:32px}
-footer{background:var(--deep);color:var(--mute);font-size:15px;padding-block:28px 44px}
+footer{background:var(--deep);color:var(--mute);font-size:15px;padding-block:28px 44px}.fl{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:10px}.fl a{padding:6px 0}
 @media(max-width:1000px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:760px){.hero .in,.now,.now.wide{grid-template-columns:minmax(0,1fr)}.hero .in{gap:26px}.new ul{gap:10px}.new .card b{font-size:15px}.new .card .from{font-size:14px}.now{padding-block:24px 44px}.now:not(.wide) .scr{width:min(100%,46vh);margin:auto}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}#cols.cut li:nth-child(5){display:none}input{width:100%}.parts{grid-template-columns:repeat(3,1fr)}.book{grid-template-columns:minmax(0,1fr);gap:24px}.book .info{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 18px;align-items:start}.book .cover{width:104px;margin:0}.book .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav .in{gap:20px}.nav .out{margin-left:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -93,7 +93,7 @@ footer{background:var(--deep);color:var(--mute);font-size:15px;padding-block:28p
 <section class="light classics sec" id="columns"><div class="in"><div class="top"><div><h2>칼럼 영상</h2><p>부산포커스에 연재하는 칼럼을 1분 남짓한 수묵 영상으로 옮겼습니다.</p></div><input id="q" type="search" aria-label="칼럼 영상 찾기" placeholder="제목이나 한자로 찾기"></div><ul class="grid" id="cols"></ul><p id="none" hidden>찾는 영상이 없습니다. 다른 낱말로 찾아보세요.</p><button class="btn more" id="more" type="button" hidden>칼럼 영상 모두 보기</button></div></section>
 <section class="sec link"><div class="in"><div><h2>더 깊이 배우고 싶다면</h2><p>원문으로 읽는 전체 강의와 책 목록, 강좌 신청은 단산학당 공식 홈페이지에 있습니다.</p></div><div class="go"><a class="btn main" href="https://dansan.co.kr" target="_blank" rel="noopener">공식 홈페이지</a><a class="btn" href="https://www.youtube.com/@DansanAcademy" target="_blank" rel="noopener">유튜브 채널</a></div></div></section>
 </main>
-<footer><div class="in">칼럼 글은 단산 박찬근, <a href="https://m.pusanfocus.com/b.html?n_n=%EB%8B%A8%EC%82%B0%EB%B0%95%EC%B0%AC%EA%B7%BC" target="_blank" rel="noopener">부산포커스 연재</a>입니다. 칼럼의 요약과 영상은 글을 바탕으로 AI(Claude)로 만들었습니다.</div></footer>
+<footer><div class="in"><p>단산 박찬근의 강의와 책, 칼럼을 바탕으로 만든 영상입니다. 요약과 영상 제작에는 AI(Claude)를 활용했습니다.</p><p class="fl"><a href="https://dansan.co.kr" target="_blank" rel="noopener">단산학당 홈페이지</a><a href="https://www.youtube.com/@DansanAcademy" target="_blank" rel="noopener">유튜브 원본 강의</a><a href="https://m.pusanfocus.com/b.html?n_n=%EB%8B%A8%EC%82%B0%EB%B0%95%EC%B0%AC%EA%B7%BC" target="_blank" rel="noopener">부산포커스 칼럼 원문</a></p></div></footer>
 <script>{
 const $=i=>document.getElementById(i),el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
 const day=d=>{const[y,m,a]=d.split('-');return`${y}년 ${+m}월 ${+a}일`};
