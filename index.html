@@ -111,18 +111,19 @@ const get=f=>fetch(f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw f;return r.json
 
 const LIMIT=5,STEP=10;let cols=[],items=[],soon=[],cur=null,IX=[],BK=[];
 const key=x=>x.type==='column'?'c'+x.uid:x.type==='lecture'?'y-'+x.slug+'-'+x.youtube:'v-'+x.id;
-const thumb=x=>x.youtube&&!x.file?'https://i.ytimg.com/vi/'+x.youtube+'/hqdefault.jpg':'posters/'+x.file+'.jpg';
-const waiting=x=>x.soon&&!x.file&&x.youtube;
+const made=x=>x.file||x.yt;
+const thumb=x=>x.yt&&!x.file?'https://i.ytimg.com/vi/'+x.yt+'/hqdefault.jpg':x.youtube&&!x.file?'https://i.ytimg.com/vi/'+x.youtube+'/hqdefault.jpg':'posters/'+x.file+'.jpg';
+const waiting=x=>x.soon&&!made(x)&&x.youtube;
 const label={lecture:x=>'원본 강의, '+x.book,column:x=>'칼럼관, '+day(x.date),classic:x=>'고전관'+(x.book?', '+x.book:''),book:x=>'책관'+(x.book?', '+x.book:'')};
 function screen(x,play){const s=$('scr');
- if(x.file){const v=el('video',{controls:true,playsInline:true,preload:'metadata',poster:thumb(x)});if(!x.soon)v.src='videos/'+x.file+'.mp4';s.replaceChildren(v);if(play&&!x.soon)v.play().catch(()=>{});return}
- const run=()=>s.replaceChildren(el('iframe',{src:'https://www.youtube-nocookie.com/embed/'+x.youtube+'?autoplay=1&rel=0',title:x.title,allow:'autoplay; encrypted-media; picture-in-picture; fullscreen',allowFullscreen:true,referrerPolicy:'strict-origin-when-cross-origin'}));
+ if(x.file&&!x.yt){const v=el('video',{controls:true,playsInline:true,preload:'metadata',poster:thumb(x)});if(!x.soon)v.src='videos/'+x.file+'.mp4';s.replaceChildren(v);if(play&&!x.soon)v.play().catch(()=>{});return}
+ const run=()=>s.replaceChildren(el('iframe',{src:'https://www.youtube-nocookie.com/embed/'+(x.yt||x.youtube)+'?autoplay=1&rel=0&playsinline=1',title:x.title,allow:'autoplay; encrypted-media; picture-in-picture; fullscreen',allowFullscreen:true,referrerPolicy:'strict-origin-when-cross-origin'}));
  if(play)run();else s.replaceChildren(el('button',{className:'yt',type:'button',onclick:run},el('img',{src:thumb(x),alt:''}),el('span',{textContent:'영상 재생'})))}
-function show(x,user){cur=x;$('watch').hidden=false;$('now').classList.toggle('wide',!x.file||!!x.wide);screen(x,user);
+function show(x,user){cur=x;$('watch').hidden=false;$('now').classList.toggle('wide',!made(x)||!!x.wide);screen(x,user);
  $('kind').textContent=label[x.type](x)+(waiting(x)?', 원본 강의':'');$('t').textContent=x.title;$('s').textContent=x.summary||'';
  $('h').replaceChildren(...(x.hanja||[]).flatMap(([a,b,m])=>[el('dt',{lang:'zh-Hant',textContent:a}),el('dd',{textContent:b+'. '+m})]));
- const d=$('dl');d.hidden=!x.file||!!x.soon;if(x.file){d.href='videos/'+x.file+'.mp4';d.download=(x.type==='column'?x.date+' ':(x.book?x.book+' ':''))+x.title.replace(/[\\/:*?"<>|]/g,'')+'.mp4'}
- const l=x.type==='column'?['https://m.pusanfocus.com/a.html?uid='+(+x.uid),'칼럼 원문 읽기']:x.youtube?['https://www.youtube.com/watch?v='+x.youtube,x.file?'원본 강의 듣기':'유튜브에서 보기']:x.link?[x.link,x.linkText||'자세히 보기']:null;
+ const d=$('dl');d.hidden=!x.file||!!x.yt||!!x.soon;if(x.file){d.href='videos/'+x.file+'.mp4';d.download=(x.type==='column'?x.date+' ':(x.book?x.book+' ':''))+x.title.replace(/[\\/:*?"<>|]/g,'')+'.mp4'}
+ const l=x.type==='column'?['https://m.pusanfocus.com/a.html?uid='+(+x.uid),'칼럼 원문 읽기']:x.youtube?['https://www.youtube.com/watch?v='+x.youtube,made(x)?'원본 강의 듣기':'유튜브에서 보기']:x.link?[x.link,x.linkText||'자세히 보기']:null;
  $('src').hidden=!l;if(l){$('src').href=l[0];$('src').textContent=l[1]}
  $('say').textContent=waiting(x)||x.type==='lecture'?'이 장의 영상은 아직 걸리지 않았습니다. 원본 강의로 먼저 만나 보세요.':x.soon?'이 영상은 올리는 중입니다.':'';
  document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-current',b.dataset.k===key(x)));
@@ -162,7 +163,7 @@ async function classics(){const my=++cseq;$('ln').textContent='영상의 바탕�
  $('ps').replaceChildren(new Option('전체',''),...P.map(([n,v],i)=>new Option(n+' ('+v.length+')',i)));
  const draw=()=>rows(b,$('ps').value===''?all:P[$('ps').value][1]);$('ps').onchange=draw;draw()}
 const rows=(b,L)=>rowList($('rows'),$('rowmore'),L.map(v=>[b,v]));
-function rowList(ul,btn,L,named){let n=10;const go=f=>{ul.replaceChildren(...L.slice(0,n).map(([b,v])=>{const done=items.find(x=>x.youtube===v[0]&&x.file),x=done||asLec(b,v),k=v[1].indexOf(' | '),cut=k>0&&k<=16,e=el('button',{type:'button',onclick:()=>show(x,true)}),pt=[named?b.name:'',cut?v[1].slice(0,k):''].filter(Boolean).join(' ');
+function rowList(ul,btn,L,named){let n=10;const go=f=>{ul.replaceChildren(...L.slice(0,n).map(([b,v])=>{const done=items.find(x=>x.youtube===v[0]&&made(x)),x=done||asLec(b,v),k=v[1].indexOf(' | '),cut=k>0&&k<=16,e=el('button',{type:'button',onclick:()=>show(x,true)}),pt=[named?b.name:'',cut?v[1].slice(0,k):''].filter(Boolean).join(' ');
   if(pt)e.append(el('span',{className:'pt',textContent:pt}));e.append(el('span',{className:'tt',textContent:cut?v[1].slice(k+3):v[1]}));if(done)e.append(el('span',{className:'ok',textContent:'영상 있음'}));e.dataset.k=key(x);e.setAttribute('aria-current',x===cur||!!cur&&key(x)===key(cur));return el('li',{},e)}));
   btn.hidden=n>=L.length;btn.textContent='더보기';btn.setAttribute('aria-label','더보기, '+Math.max(0,L.length-n)+'편 남음');if(f!=null)ul.children[f]?.firstChild.focus({preventScroll:true})};btn.onclick=()=>{const f=n;n+=20;go(f)};go()}
 async function findClassics(){const q=$('qc').value;if(!words(q).length)return classics();const my=++cseq,F=seek(items.filter(x=>x.type==='classic'),q);
