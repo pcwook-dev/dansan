@@ -25,18 +25,15 @@ p{margin:0}a{color:inherit}
 .nav a:hover{color:var(--gold)}
 .nav .home{font:700 20px var(--serif);color:var(--gold)}
 .nav .out{margin-left:auto;color:var(--mute)}
-.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,470px);gap:clamp(28px,6vw,96px);align-items:center;padding-block:clamp(34px,5vw,64px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(34px,5vw,64px)}
 h1{font-size:clamp(42px,5.4vw,70px);line-height:1.2;color:var(--gold)}
 .hero .lead{font-size:clamp(18px,1.7vw,21px);margin-top:16px;max-width:23em}
 .new h2{font-size:20px;margin-bottom:14px}
-.find{display:flex;margin-top:26px;max-width:470px}.find input{flex:1;height:54px;font-size:17px;width:auto;border:0}.find button{min-height:54px;flex:none}
-.try{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin-top:10px;font-size:16px;color:var(--mute)}.try button{all:unset;cursor:pointer;padding:6px 0;color:var(--pale);text-decoration:underline;text-underline-offset:5px}.try button:focus-visible{outline:3px solid var(--gold)}
+.find{display:flex;margin-top:22px;max-width:320px}.find input{flex:1;height:44px;font-size:16px;width:auto;border:0}.find button{min-height:44px;padding:8px 16px;flex:none}
 .nav .go-find{all:unset;cursor:pointer;flex:none;padding:12px 0 12px 14px;color:var(--gold);font-weight:600;font-size:16px}.nav .go-find:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}.tabs button{all:unset;cursor:pointer;border:1px solid #6f7886;padding:8px 16px;font-size:16px}.tabs button[aria-pressed=true]{background:var(--indigo);border-color:var(--indigo);color:#fff}.tabs button:disabled{opacity:.45;cursor:default}.tabs button:focus-visible{outline:3px solid var(--jade);outline-offset:2px}
 .hit{margin-top:36px}.hit:first-child{margin-top:0}.hit h3{font-size:22px;margin-bottom:16px}.hit .rows{margin-top:0}
-.new ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:14px 20px;align-items:start}
-.new li:first-child{grid-row:span 2}.new li:first-child b{font-size:21px;line-height:1.45}.new li:not(:first-child) b{font-size:15px;line-height:1.45}.new li:not(:first-child) .from{margin-top:8px;font-size:14px}
-.new li:first-child img{border:3px solid var(--gold);padding:5px;background:none}
+.new ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .new .card time,.new .card .from{color:var(--mute)}.new .card[aria-current=true] img{outline-color:var(--gold)}
 .card .from{display:block;margin-top:12px;font-size:15px;color:var(--soft)}
 .watch{background:var(--deep)}
@@ -91,12 +88,12 @@ input{font:16px "IBM Plex Sans KR","Noto Sans CJK KR",sans-serif;height:48px;wid
 .rows .pt{flex:none;width:7.6em;color:var(--soft);font-size:15px}.rows .tt{flex:1}.rows .ok{flex:none;font-size:13px;font-weight:600;color:#fff;background:var(--jade);padding:1px 8px}
 footer{background:var(--deep);color:var(--mute);font-size:15px;padding-block:28px 44px}.fl{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:10px}.fl a{padding:6px 0}
 @media(max-width:1000px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:760px){.nav .out{display:none}.nav .go-find{margin-left:auto;padding-left:0}.nav .home{font-size:18px}.hero .in,.now,.now.wide{grid-template-columns:minmax(0,1fr)}.hero .in{gap:26px}.new ul{gap:12px 14px}.now{padding-block:24px 44px}.now:not(.wide) .scr{width:min(100%,46vh);margin:auto}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}.grid.cut li:nth-child(5){display:none}input{width:100%}.parts{grid-template-columns:repeat(4,1fr)}.parts b{font-size:18px}.parts button{font-size:14px;padding:9px 1px}.rows{grid-template-columns:minmax(0,1fr)}.rows .pt{width:6.4em}.book{grid-template-columns:minmax(0,1fr);gap:24px}.book .info{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 18px;align-items:start}.book .cover{width:104px;margin:0}.book .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav .in{gap:14px}}
+@media(max-width:760px){.nav .out{display:none}.nav .go-find{margin-left:auto;padding-left:0}.nav .home{font-size:18px}.hero .in,.now,.now.wide{grid-template-columns:minmax(0,1fr)}.hero .in{gap:26px}.new ul{gap:10px}.new .card b{font-size:15px}.new .card .from{font-size:14px}.find{max-width:none}.now{padding-block:24px 44px}.now:not(.wide) .scr{width:min(100%,46vh);margin:auto}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}.grid.cut li:nth-child(5){display:none}input{width:100%}.parts{grid-template-columns:repeat(4,1fr)}.parts b{font-size:18px}.parts button{font-size:14px;padding:9px 1px}.rows{grid-template-columns:minmax(0,1fr)}.rows .pt{width:6.4em}.book{grid-template-columns:minmax(0,1fr);gap:24px}.book .info{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 18px;align-items:start}.book .cover{width:104px;margin:0}.book .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav .in{gap:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <nav class="nav" aria-label="주 메뉴"><div class="in"><a class="home" href="#top">단산학당 영상관</a><a href="#classics">고전관</a><a href="#books" id="nb" hidden>책관</a><a href="#columns">칼럼관</a><a class="out" href="https://dansan.co.kr" target="_blank" rel="noopener">단산학당 홈페이지</a><button class="go-find" id="gofind" type="button">찾기</button></div></nav>
 <main>
-<section class="hero" id="top"><div class="in"><div><h1>단산학당 영상관</h1><p class="lead">옛글 한 장을 영상 한 편으로 만나는 곳. 한문을 몰라도 이야기로 보고, 원본 강의로 이어 들을 수 있습니다.</p><form class="find" id="find" role="search"><input id="qa" type="search" autocomplete="off" aria-label="영상관 전체에서 찾기" placeholder="낱말이나 한자로 찾기"><button class="btn main" type="submit">찾기</button></form><div class="try" id="try"><span>이런 낱말은 어떠세요</span><button type="button">배움</button><button type="button">마음</button><button type="button">효도</button><button type="button">벗</button></div></div>
+<section class="hero" id="top"><div class="in"><div><h1>단산학당 영상관</h1><p class="lead">옛글 한 장을 영상 한 편으로 만나는 곳. 한문을 몰라도 이야기로 보고, 원본 강의로 이어 들을 수 있습니다.</p><form class="find" id="find" role="search"><input id="qa" type="search" autocomplete="off" aria-label="영상관 전체에서 찾기" placeholder="낱말이나 한자로 찾기"><button class="btn main" type="submit">찾기</button></form></div>
 <div class="new"><h2>새로 걸린 영상</h2><ul id="recent"></ul></div></div></section>
 <section class="light sec" id="search" aria-label="찾은 결과" hidden><div class="in"><div class="top"><div><h2 id="qh" tabindex="-1"></h2><p id="qn" role="status"></p></div><button class="btn" id="qx" type="button">검색 닫기</button></div><div class="tabs" id="tabs"></div><div id="hits"></div></div></section>
 <section class="watch" id="watch" aria-label="영상 보기" hidden><div class="in now" id="now"><div class="scr" id="scr"></div><div><p class="kind" id="kind"></p><h2 id="t">영상을 불러오는 중입니다</h2><p class="sum" id="s"></p><dl id="h"></dl><div class="go"><a class="btn main" id="dl" download hidden>영상 다운로드</a><a class="btn" id="src" target="_blank" rel="noopener" hidden></a><button class="btn" id="cp" type="button">링크 복사</button></div><p class="say" id="say" role="status"></p></div></div></section>
@@ -188,7 +185,7 @@ async function search(q,{push=true,focus=true}={}){q=q.trim();if(!words(q).lengt
   $('hits').replaceChildren(...R.filter(([n,L])=>L.length&&(tab==='전체'||tab===n)).map(([n,L])=>{const lecs=n==='원본 강의',u=el('ul',{className:lecs?'rows':'grid'}),m=el('button',{className:'btn more',type:'button'});lecs?rowList(u,m,L,true):list(u,m,L);return el('div',{className:'hit'},el('h3',{textContent:n}),u,m)}))};draw()}
 function closeSearch(){sseq++;$('search').hidden=true;$('qa').value='';if(location.hash.startsWith('#q='))history.pushState(null,'',location.pathname+location.search)}
 const qHash=()=>{try{return location.hash.startsWith('#q=')?decodeURIComponent(location.hash.slice(3)):''}catch{return''}};
-$('find').onsubmit=e=>{e.preventDefault();search($('qa').value)};$('try').onclick=e=>{if(e.target.tagName==='BUTTON')search(e.target.textContent)};
+$('find').onsubmit=e=>{e.preventDefault();search($('qa').value)};
 $('qx').onclick=()=>{closeSearch();$('top').scrollIntoView()};$('gofind').onclick=()=>{$('top').scrollIntoView();$('qa').focus({preventScroll:true});$('qa').select()};
 $('qc').oninput=wait(findClassics);$('qb').oninput=wait(shelf);
 async function lecHash(){const m=location.hash.match(/^#y-([a-z]+)-([\w-]{11})$/),b=m&&IX.find(x=>x.slug===m[1]);if(!b)return null;const d=await lec(b.slug),v=d?.parts.flatMap(p=>p[1]).find(y=>y[0]===m[2]);return v?asLec(b,v):null}
