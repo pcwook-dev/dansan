@@ -116,8 +116,17 @@ const thumb=x=>x.yt&&!x.file?'https://i.ytimg.com/vi/'+x.yt+'/hqdefault.jpg':x.y
 const waiting=x=>x.soon&&!made(x)&&x.youtube;
 const label={lecture:x=>'원본 강의, '+x.book,column:x=>'칼럼관, '+day(x.date),classic:x=>'고전관'+(x.book?', '+x.book:''),book:x=>'책관'+(x.book?', '+x.book:'')};
 function screen(x,play){const s=$('scr');
- if(x.file&&!x.yt){const v=el('video',{controls:true,playsInline:true,preload:'metadata',poster:thumb(x)});if(!x.soon)v.src='videos/'+x.file+'.mp4';s.replaceChildren(v);if(play&&!x.soon)v.play().catch(()=>{});return}
- const run=()=>s.replaceChildren(el('iframe',{src:'https://www.youtube-nocookie.com/embed/'+(x.yt||x.youtube)+'?autoplay=1&rel=0&playsinline=1',title:x.title,allow:'autoplay; encrypted-media; picture-in-picture; fullscreen',allowFullscreen:true,referrerPolicy:'strict-origin-when-cross-origin'}));
+ if(x.yt){const Y='https://www.youtube-nocookie.com',cover=(t,at)=>s.replaceChildren(el('button',{className:'yt',type:'button',onclick:()=>go(at)},el('img',{src:thumb(x),alt:''}),el('span',{textContent:t}))),
+  go=at=>{const f=el('iframe',{src:Y+'/embed/'+x.yt+'?autoplay=1&rel=0&playsinline=1&controls=0&fs=0&iv_load_policy=3&enablejsapi=1&start='+Math.floor(at)+'&origin='+encodeURIComponent(location.origin),title:x.title,allow:'autoplay; encrypted-media',referrerPolicy:'strict-origin-when-cross-origin'});let now=at,len=0,on=false;
+   const say=o=>f.contentWindow?.postMessage(JSON.stringify({...o,id:1,channel:'widget'}),Y),noCC=()=>say({event:'command',func:'setOption',args:['captions','track',{}]}),
+   hear=e=>{if(!f.isConnected)return removeEventListener('message',hear);if(e.origin!==Y||e.source!==f.contentWindow)return;let i;try{i=JSON.parse(e.data).info}catch{return}if(!i||typeof i!=='object')return;
+    if(i.currentTime!=null)now=i.currentTime;if(i.duration)len=i.duration;
+    if(i.playerState===1&&!on){on=true;noCC();[300,900,2000].forEach(t=>setTimeout(noCC,t))}
+    if(on&&(i.playerState===0||i.playerState===2)){const end=i.playerState===0||len&&now>len-1;cover(end?'다시 보기':'이어 보기',end?0:now)}};
+   addEventListener('message',hear);f.onload=()=>say({event:'listening'});s.replaceChildren(f)};
+  return play?go(0):cover('영상 재생',0)}
+ if(x.file){const v=el('video',{controls:true,playsInline:true,preload:'metadata',poster:thumb(x)});if(!x.soon)v.src='videos/'+x.file+'.mp4';s.replaceChildren(v);if(play&&!x.soon)v.play().catch(()=>{});return}
+ const run=()=>s.replaceChildren(el('iframe',{src:'https://www.youtube-nocookie.com/embed/'+x.youtube+'?autoplay=1&rel=0&playsinline=1',title:x.title,allow:'autoplay; encrypted-media; picture-in-picture; fullscreen',allowFullscreen:true,referrerPolicy:'strict-origin-when-cross-origin'}));
  if(play)run();else s.replaceChildren(el('button',{className:'yt',type:'button',onclick:run},el('img',{src:thumb(x),alt:''}),el('span',{textContent:'영상 재생'})))}
 function show(x,user){cur=x;$('watch').hidden=false;$('now').classList.toggle('wide',!made(x)||!!x.wide);screen(x,user);
  $('kind').textContent=label[x.type](x)+(waiting(x)?', 원본 강의':'');$('t').textContent=x.title;$('s').textContent=x.summary||'';
