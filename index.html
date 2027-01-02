@@ -160,10 +160,10 @@ $('cp').onclick=()=>navigator.clipboard.writeText(location.href.split('#')[0]+'#
 let book='논어',LC={},cseq=0;
 const lec=slug=>LC[slug]||=get('lectures/'+slug+'.json').catch(()=>{delete LC[slug];return null});
 const asLec=(b,[id,t])=>{const w=soon.find(x=>x.youtube===id);return{type:'lecture',book:b.name,slug:b.slug,youtube:id,title:t,hanja:w?.hanja,summary:w?.summary}};
-async function classics(){const my=++cseq;$('ln').textContent='영상의 바탕이 된 단산학당 강의입니다. 여기서 한 장씩 골라 영상으로 옮기고 있습니다.';const C=items.filter(x=>x.type==='classic'),no=x=>parseInt(x.no)||0,b=IX.find(x=>x.name===book)||IX[0];
+async function classics(){const my=++cseq;$('ln').textContent='영상의 바탕이 된 단산학당 강의입니다. 여기서 한 장씩 골라 영상으로 옮기고 있습니다.';const C=items.filter(x=>x.type==='classic'),no=x=>parseInt(x.no)||(x.no?999:0),b=IX.find(x=>x.name===book)||IX[0];
  $('cn').textContent='논어에서 한시까지, 책을 고르면 그 책의 영상이 걸립니다.';
  $('parts').replaceChildren(...IX.map(x=>{const n=C.filter(y=>y.book===x.name).length,e=el('button',{type:'button',onclick:()=>{book=x.name;$('qc').value='';classics();$('parts').children[IX.indexOf(x)].firstChild.focus({preventScroll:true})}},el('b',{lang:'zh-Hant',textContent:x.hanja}),x.name);if(n)e.append(el('small',{textContent:'영상 '+n+'편'}));e.setAttribute('aria-pressed',x===b);return el('li',{},e)}));
- const F=C.filter(x=>x.book===(b?b.name:book)).sort((a,c)=>no(a)-no(c));list($('cls'),$('clsmore'),F);
+ const F=C.filter(x=>x.book===(b?b.name:book)),pt=[...new Set(F.map(x=>x.part||''))];F.sort((a,c)=>pt.indexOf(a.part||'')-pt.indexOf(c.part||'')||no(a)-no(c));list($('cls'),$('clsmore'),F);
  if(!b){$('lec').hidden=true;return}
  $('yet').hidden=!!F.length;$('yet').textContent=b.name+' 영상은 아직 걸리지 않았습니다. 아래 원본 강의로 먼저 만나 보세요.';
  $('lt').textContent=b.name+' 원본 강의 '+b.count+'편';$('rows').replaceChildren();$('rowmore').hidden=true;const d=await lec(b.slug);if(my!==cseq)return;$('lec').hidden=!d;if(!d)return;
