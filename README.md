@@ -1,4 +1,4 @@
-# 단산학당 영상관
+# 단산학당 별관
 
 https://pcwook-dev.github.io/dansan/
 
