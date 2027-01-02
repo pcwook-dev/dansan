@@ -67,11 +67,10 @@ input{font:16px "IBM Plex Sans KR","Noto Sans CJK KR",sans-serif;height:48px;wid
 .card time{display:block;color:var(--soft);margin-top:12px;font-size:15px}.card b{display:block;font:700 17px/1.5 var(--serif)}
 .card img+b{margin-top:12px}.card:hover b{text-decoration:underline;text-underline-offset:4px}
 .light.classics{background:#d5dcd9}
-.book{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:clamp(28px,4vw,56px)}
-.book+.book{margin-top:56px;padding-top:56px;border-top:1px solid #b9c0c2}
-.book .cover{display:block;width:150px;box-shadow:0 2px 14px #1e253340;margin-bottom:20px}
-.book h3{font-size:26px;line-height:1.35}.book .info p{color:var(--soft);margin-top:6px;font-size:16px}.book .info .st{color:var(--jade);font-weight:600}
-.book .info .btn{margin-top:18px}.book.solo .info{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:20px 28px}.book.solo .info>div{flex:1 1 220px}.book.solo .cover{margin:0}.book .grid{--n:4}
+.card.bk img{aspect-ratio:47/66.6;object-fit:cover;box-shadow:0 2px 12px #1e253333}.card.bk .from{margin-top:2px;font-size:14px;color:var(--jade)}.card.bk[aria-pressed=true] img{outline:4px solid var(--jade);outline-offset:3px}
+#shelf{margin-top:36px;padding-top:36px;border-top:1px solid #b9c0c2}.book{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,68px)}.book.solo{grid-template-columns:minmax(0,1fr)}
+.book h3{font-size:30px;line-height:1.35}.book p{color:var(--soft);margin-top:6px;font-size:16px}.book .st{color:var(--jade);font-weight:600}.book .ab{color:var(--ink);font-size:17px;margin-top:16px;max-width:34em}.book .go{margin-top:22px}.book .btn.main{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.book h4{font:700 20px/1.5 var(--serif);margin:0 0 14px}.book .pg+h4,.book .grid+h4{margin-top:34px}.book .grid{--n:3}#bks{--n:6}.toc{list-style:none;margin:0;padding:0}.toc li{padding:10px 0;border-bottom:1px solid #c6cccd;line-height:1.55;font-size:16px}
 .link .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px 40px}.link p{margin-top:12px;max-width:40em}
 .parts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(10,1fr);border-top:1px solid #8c969c;border-left:1px solid #8c969c}
 .parts li{border:1px solid #8c969c;border-width:0 1px 1px 0;display:flex}
@@ -89,7 +88,7 @@ input{font:16px "IBM Plex Sans KR","Noto Sans CJK KR",sans-serif;height:48px;wid
 .rows .pt{flex:none;width:7.6em;color:var(--soft);font-size:15px}.rows .tt{flex:1}.rows .ok{flex:none;font-size:13px;font-weight:600;color:#fff;background:var(--jade);padding:1px 8px}
 footer{background:var(--deep);color:var(--mute);font-size:15px;padding-block:28px 44px}.fl{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:10px}.fl a{padding:6px 0}
 @media(max-width:1000px){.grid{--n:4}}
-@media(max-width:760px){.nav .out{display:none}.nav .go-find{margin-left:auto;padding-left:0}.nav .home{font-size:18px}.hero .in,.now,.now.wide{grid-template-columns:minmax(0,1fr)}.hero .in{gap:26px}.new ul{gap:10px}.new .card b{font-size:15px}.new .card .from{font-size:14px}.find{max-width:none}.now{padding-block:24px 44px}.now:not(.wide) .scr{width:min(100%,46vh);margin:auto}.grid,.book .grid{--n:2.2;--g:14px}.pg{justify-content:space-between}input{width:100%}.parts{grid-template-columns:repeat(4,1fr)}.parts b{font-size:18px}.parts button{font-size:14px;padding:9px 1px}.rows{grid-template-columns:minmax(0,1fr)}.rows .pt{width:6.4em}.book{grid-template-columns:minmax(0,1fr);gap:24px}.book .info{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 18px;align-items:start}.book .cover{width:104px;margin:0}.nav .in{gap:14px}}
+@media(max-width:760px){.nav .out{display:none}.nav .go-find{margin-left:auto;padding-left:0}.nav .home{font-size:18px}.hero .in,.now,.now.wide{grid-template-columns:minmax(0,1fr)}.hero .in{gap:26px}.new ul{gap:10px}.new .card b{font-size:15px}.new .card .from{font-size:14px}.find{max-width:none}.now{padding-block:24px 44px}.now:not(.wide) .scr{width:min(100%,46vh);margin:auto}.grid,.book .grid{--n:2.2;--g:14px}#bks{--n:3.2}#bks b{font-size:15px}.pg{justify-content:space-between}input{width:100%}.parts{grid-template-columns:repeat(4,1fr)}.parts b{font-size:18px}.parts button{font-size:14px;padding:9px 1px}.rows{grid-template-columns:minmax(0,1fr)}.rows .pt{width:6.4em}.book{grid-template-columns:minmax(0,1fr);gap:30px}.nav .in{gap:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <nav class="nav" aria-label="주 메뉴"><div class="in"><a class="home" href="#top">단산학당 별관</a><a href="#classics">고전관</a><a href="#books" id="nb" hidden>책관</a><a href="#columns">칼럼관</a><a class="out" href="https://dansan.co.kr" target="_blank" rel="noopener">단산학당 홈페이지</a><button class="go-find" id="gofind" type="button">찾기</button></div></nav>
@@ -100,7 +99,7 @@ footer{background:var(--deep);color:var(--mute);font-size:15px;padding-block:28p
 <dialog class="watch" id="watch" aria-label="영상 보기"><div class="bar"><div class="in"><button id="wp" type="button">이전 영상</button><button id="wq" type="button">다음 영상</button><span id="wn"></span><button id="wx" type="button">닫기</button></div></div><div class="in now" id="now"><div class="scr" id="scr"></div><div><p class="kind" id="kind"></p><h2 id="t">영상을 불러오는 중입니다</h2><p class="sum" id="s"></p><dl id="h"></dl><div class="go"><a class="btn main" id="dl" download hidden>영상 다운로드</a><a class="btn" id="src" target="_blank" rel="noopener" hidden></a><button class="btn" id="cp" type="button">링크 복사</button></div><p class="say" id="say" role="status"></p></div></div></dialog>
 <section class="classics light sec" id="classics"><div class="in"><div class="top"><div><h2>고전관</h2><p id="cn"></p></div><input id="qc" type="search" autocomplete="off" aria-label="고전관에서 찾기" placeholder="고전관에서 찾기"></div><ul class="parts" id="parts" aria-label="고전 고르기"></ul><ul class="grid" id="cls"></ul><div class="pg" id="clsmore" hidden></div><p class="yet" id="yet" hidden></p>
 <div class="lec" id="lec" hidden><div class="hd"><div><h3 id="lt"></h3><p id="ln">영상의 바탕이 된 단산학당 강의입니다. 여기서 한 장씩 골라 영상으로 옮기고 있습니다.</p></div><label id="pl">편 고르기 <select id="ps"></select></label></div><ul class="rows" id="rows"></ul><div class="pg" id="rowmore" hidden></div></div></div></section>
-<section class="light sec" id="books" hidden><div class="in"><div class="top"><div><h2>책관</h2><p>단산이 쓴 책 속 이야기를 영상으로 먼저 펼쳐 봅니다.</p></div><input id="qb" type="search" autocomplete="off" aria-label="책관에서 찾기" placeholder="책관에서 찾기"></div><div id="shelf"></div><p id="bnone" hidden>책관에 찾는 영상이 없습니다. 다른 낱말로 찾아보세요.</p></div></section>
+<section class="light sec" id="books" hidden><div class="in"><div class="top"><div><h2>책관</h2><p>표지를 누르면 책 소개와 차례, 책 속 이야기 영상이 나옵니다.</p></div><input id="qb" type="search" autocomplete="off" aria-label="책관에서 찾기" placeholder="책관에서 찾기"></div><ul class="grid" id="bks" aria-label="책 고르기"></ul><div class="pg" id="bksmore" hidden></div><div id="shelf" aria-live="polite"></div><p id="bnone" hidden>책관에 찾는 영상이 없습니다. 다른 낱말로 찾아보세요.</p></div></section>
 <section class="light classics sec" id="columns"><div class="in"><div class="top"><div><h2>칼럼관</h2><p>부산포커스에 연재하는 칼럼이 1분 남짓한 수묵 영상으로 걸립니다.</p></div><input id="q" type="search" autocomplete="off" aria-label="칼럼관에서 찾기" placeholder="칼럼관에서 찾기"></div><ul class="grid" id="cols"></ul><p id="none" hidden>칼럼관에 찾는 영상이 없습니다. 다른 낱말로 찾아보세요.</p><div class="pg" id="more" hidden></div></div></section>
 <section class="sec link" id="story"><div class="in"><div><h2>학당 옆에 별관을 열었습니다</h2><p>단산학당은 1991년 파주의 작은 서당에서 시작해, 2017년부터 유튜브로 고전을 강의해 왔습니다. 별관은 그 강의와 책, 칼럼에서 한 대목씩 골라 누구나 편히 볼 수 있는 짧은 영상으로 옮깁니다.</p><p>영상을 보다가 더 깊이 배우고 싶어지면 학당으로 건너오세요. 전체 강의와 원문, 강좌 신청이 그곳에 있습니다.</p></div><div class="go"><a class="btn main" href="https://dansan.co.kr" target="_blank" rel="noopener">단산학당 홈페이지</a><a class="btn" href="https://www.youtube.com/@DansanAcademy" target="_blank" rel="noopener">유튜브 강의</a></div></div></section>
 </main>
@@ -139,7 +138,7 @@ function show(x,user,L){cur=x;if(!L||!L.includes(x))L=near(x);const at=L.indexOf
  $('kind').textContent=label[x.type](x)+(waiting(x)?', 원본 강의':'');$('t').textContent=x.title;$('s').textContent=x.summary||'';
  $('h').replaceChildren(...(x.hanja||[]).flatMap(([a,b,m])=>[el('dt',{lang:'zh-Hant',textContent:a}),el('dd',{textContent:b+'. '+m})]));
  const d=$('dl');d.hidden=!x.file||!!x.yt||!!x.soon;if(x.file){d.href='videos/'+x.file+'.mp4';d.download=(x.type==='column'?x.date+' ':(x.book?x.book+' ':''))+x.title.replace(/[\\/:*?"<>|]/g,'')+'.mp4'}
- const l=x.type==='column'?['https://m.pusanfocus.com/a.html?uid='+(+x.uid),'칼럼 원문 읽기']:x.youtube?['https://www.youtube.com/watch?v='+x.youtube,made(x)?'원본 강의 듣기':'유튜브에서 보기']:x.link?[x.link,x.linkText||'자세히 보기']:null;
+ const l=x.type==='column'?['https://m.pusanfocus.com/a.html?uid='+(+x.uid),'칼럼 원문 읽기']:x.youtube?['https://www.youtube.com/watch?v='+x.youtube,made(x)?'원본 강의 듣기':'유튜브에서 보기']:x.link?[x.link,x.linkText||'자세히 보기']:x.type==='book'&&BK.find(b=>b.title===x.book)?.link?[BK.find(b=>b.title===x.book).link,'교보문고에서 책 보기']:null;
  $('src').hidden=!l;if(l){$('src').href=l[0];$('src').textContent=l[1]}
  $('say').textContent=waiting(x)||x.type==='lecture'?'이 장의 영상은 아직 걸리지 않았습니다. 원본 강의로 먼저 만나 보세요.':x.soon?'이 영상은 올리는 중입니다.':'';
  document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-current',b.dataset.k===key(x)));
@@ -148,10 +147,10 @@ function show(x,user,L){cur=x;if(!L||!L.includes(x))L=near(x);const at=L.indexOf
 $('wx').onclick=leave;$('watch').oncancel=e=>{e.preventDefault();leave()};
 const card=(x,L)=>{const b=el('button',{className:'card',type:'button',onclick:()=>show(x,true,L)},el('img',{src:thumb(x),alt:'',loading:'lazy'}));if(x.date&&x.type==='column')b.append(el('time',{textContent:day(x.date)}));b.append(el('b',{textContent:x.title}));b.dataset.k=key(x);b.setAttribute('aria-current',x===cur);return el('li',{},b)};
 const arrow=(d,t,f)=>{const b=el('button',{type:'button',onclick:()=>b.getAttribute('aria-disabled')==='true'||f()});b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+d+'"/></svg>';b.setAttribute('aria-label',t);return b};
-function pager(pg,back,next){const a=arrow('M15 4 7 12l8 8','앞의 목록 보기',back),z=arrow('m9 4 8 8-8 8','다음 목록 보기',next),n=el('span');n.setAttribute('role','status');pg.replaceChildren(a,n,z);return(from,to,all)=>{pg.hidden=from<=1&&to>=all;n.textContent=(from===to?from:from+'–'+to)+' / '+all+'편';a.setAttribute('aria-disabled',from<=1);z.setAttribute('aria-disabled',to>=all)}}
-function list(ul,pg,L){ul.ro?.disconnect();ul.replaceChildren(...L.map(x=>{const l=card(x,L);if(x.type==='book')l.querySelector('time')?.remove();return l}));ul.scrollLeft=0;if(!L.length){pg.hidden=true;return}
+function pager(pg,back,next,u='편'){const a=arrow('M15 4 7 12l8 8','앞의 목록 보기',back),z=arrow('m9 4 8 8-8 8','다음 목록 보기',next),n=el('span');n.setAttribute('role','status');pg.replaceChildren(a,n,z);return(from,to,all)=>{pg.hidden=from<=1&&to>=all;n.textContent=(from===to?from:from+'–'+to)+' / '+all+u;a.setAttribute('aria-disabled',from<=1);z.setAttribute('aria-disabled',to>=all)}}
+function list(ul,pg,L,mk){ul.ro?.disconnect();ul.replaceChildren(...L.map(x=>{if(mk)return mk(x);const l=card(x,L);if(x.type==='book')l.querySelector('time')?.remove();return l}));ul.scrollLeft=0;if(!L.length){pg.hidden=true;return}
  const w=()=>ul.children[1]?ul.children[1].offsetLeft-ul.children[0].offsetLeft:ul.clientWidth,see=()=>Math.max(1,Math.floor((ul.clientWidth+4)/w())),first=()=>Math.round(ul.scrollLeft/w());
- const turn=d=>ul.scrollTo({left:Math.max(0,first()+d*see())*w(),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'}),put=pager(pg,()=>turn(-1),()=>turn(1));
+ const turn=d=>ul.scrollTo({left:Math.max(0,first()+d*see())*w(),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'}),put=pager(pg,()=>turn(-1),()=>turn(1),mk?'권':'편');
  const upd=()=>{if(!ul.clientWidth)return;const end=ul.scrollLeft+ul.clientWidth>=ul.scrollWidth-4,to=end?L.length:Math.min(L.length,first()+see());put(end?Math.max(1,L.length-see()+1):first()+1,to,L.length)};
  ul.onscroll=upd;ul.ro=new ResizeObserver(upd);ul.ro.observe(ul)}
 const norm=t=>(t||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,''),words=q=>q.trim().split(/\s+/).map(norm).filter(Boolean);
@@ -192,12 +191,19 @@ async function findClassics(){const q=$('qc').value;if(!words(q).length)return c
  $('parts').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',false));list($('cls'),$('clsmore'),F);$('yet').hidden=!!F.length;$('yet').textContent='고전관에 찾는 영상이 없습니다.';
  const L=await seekLec(q);if(my!==cseq)return;$('lec').hidden=!L.length;$('pl').hidden=true;if(!F.length)$('yet').textContent=L.length?'아직 걸린 영상은 없습니다. 아래 원본 강의에서 찾았습니다.':'찾는 글이 없습니다. 다른 낱말로 찾아보세요.';
  $('lt').textContent='원본 강의에서 찾은 '+L.length+'편';$('ln').textContent='제목을 누르면 강의가 바로 재생됩니다.';rowList($('rows'),$('rowmore'),L,true)}
-function shelf(){const P=items.filter(x=>x.type==='book'),q=$('qb').value,on=words(q).length,hit=on?new Set(seek(P,q)):null;$('shelf').replaceChildren();
- for(const t of [...new Set([...BK.map(b=>b.title),...P.map(x=>x.book)])]){const L=P.filter(x=>x.book===t&&(!on||hit.has(x))),b=BK.find(y=>y.title===t)||{title:t};if(on&&!L.length&&!words(q).every(w=>norm([b.title,b.sub,b.about].join(' ')).includes(w)))continue;
-  const d=el('div',{},el('h3',{textContent:t}));if(b.sub)d.append(el('p',{textContent:b.sub}));if(b.status)d.append(el('p',{className:'st',textContent:b.status}));if(b.about)d.append(el('p',{textContent:b.about}));if(b.link)d.append(el('a',{className:'btn',href:b.link,target:'_blank',rel:'noopener',textContent:b.linkText||'책 사러 가기'}));
-  const f=el('div',{className:'info'});if(b.cover)f.append(el('img',{className:'cover',src:b.cover,alt:t+' 표지',loading:'lazy'}));f.append(d);
-  const u=el('ul',{className:'grid'}),m=el('div',{className:'pg'});list(u,m,L);$('shelf').append(el('article',{className:L.length?'book':'book solo'},f,...(L.length?[el('div',{},u,m)]:[])))}
- $('bnone').hidden=!!$('shelf').children.length}
+let bk1=null;
+function shelf(){const P=items.filter(x=>x.type==='book'),q=$('qb').value,w=words(q),on=w.length,hit=new Set(seek(P,q)),all=[...BK,...[...new Set(P.map(x=>x.book))].filter(t=>!BK.some(b=>b.title===t)).map(title=>({title}))];
+ const L=on?all.filter(b=>P.some(x=>x.book===b.title&&hit.has(x))||w.every(t=>has(norm([b.title,b.sub,b.about,b.pub,...(b.toc||[])].join(' ')),t))):all;
+ $('bnone').hidden=!!L.length;if(!L.includes(bk1))bk1=L[0]||null;
+ list($('bks'),$('bksmore'),L,b=>{const n=P.filter(x=>x.book===b.title).length,e=el('button',{className:'card bk',type:'button',onclick:()=>{bk1=b;mark();one()}},el('img',{src:b.cover||'',alt:'',loading:'lazy'}),el('b',{textContent:b.title}),el('span',{className:'from',textContent:b.status||(n?'영상 '+n+'편':'')}));e.bk=b;return el('li',{},e)});
+ const mark=()=>$('bks').querySelectorAll('button').forEach(e=>e.setAttribute('aria-pressed',e.bk===bk1));mark();one();
+ function one(){const b=bk1;$('shelf').replaceChildren();if(!b)return;const F=P.filter(x=>x.book===b.title),d=el('div',{},el('h3',{textContent:b.title}));
+  if(b.sub)d.append(el('p',{textContent:b.sub}));if(b.status)d.append(el('p',{className:'st',textContent:b.status}));
+  const m=[b.pub,b.date&&b.date.replace(/^(\d+)-0?(\d+)$/,'$1년 $2월')].filter(Boolean).join(', ');if(m)d.append(el('p',{textContent:'박찬근 지음, '+m}));if(b.price)d.append(el('p',{className:'st',textContent:'정가 '+b.price}));
+  if(b.about)d.append(el('p',{className:'ab',textContent:b.about}));
+  const g=el('div',{className:'go'});if(b.link)g.append(el('a',{className:'btn main',href:b.link,target:'_blank',rel:'noopener',textContent:b.linkText||'책 사러 가기'}));if(b.ebook)g.append(el('a',{className:'btn',href:b.ebook,target:'_blank',rel:'noopener',textContent:'전자책 보기'}));if(g.children.length)d.append(g);
+  const R=el('div',{});if(F.length){const u=el('ul',{className:'grid'}),pg=el('div',{className:'pg'});R.append(el('h4',{textContent:'이 책의 영상'}),u,pg);$('shelf').append(el('article',{className:'book'},d,R));list(u,pg,F)}else if(b.toc)$('shelf').append(el('article',{className:'book'},d,R));else $('shelf').append(el('article',{className:'book solo'},d));
+  if(b.toc)R.append(el('h4',{textContent:'차례'}),el('ol',{className:'toc'},...b.toc.map(t=>el('li',{textContent:t}))))}}
 let sseq=0,tab='전체';
 async function search(q,{push=true,focus=true}={}){q=q.trim();if(!words(q).length)return closeSearch();const my=++sseq;$('qa').value=q;tab='전체';
  if(push&&location.hash!=='#q='+encodeURIComponent(q))history.pushState(null,'','#q='+encodeURIComponent(q));
@@ -217,7 +223,7 @@ Promise.all([get('columns.json').catch(()=>[]),get('contents.json').catch(()=>[]
  if(!cols.length&&!items.length){$('yet').hidden=false;$('yet').textContent='영상 목록을 불러오지 못했습니다. 새로고침해 주세요.';return}
  const h=byHash()||await lecHash();if(h)show(h);if(h&&h.book&&IX.some(x=>x.name===h.book))book=h.book;grid();recent();
  classics();
- const P=items.filter(x=>x.type==='book');shelf();
+ const P=items.filter(x=>x.type==='book');if(h?.type==='book')bk1=BK.find(b=>b.title===h.book)||null;shelf();
  if(P.length||bk.length)$('books').hidden=$('nb').hidden=false;
  const q0=qHash();if(q0)search(q0,{push:false});else if(!h&&/^#[a-z]+$/.test(location.hash))document.querySelector(location.hash)?.scrollIntoView()});
 }</script></body></html>
